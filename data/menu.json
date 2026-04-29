@@ -1,0 +1,4815 @@
+{
+  "restaurant": {
+    "name": "Bella Tavola",
+    "tagline": {
+      "en": "Authentic Italian Cuisine",
+      "it": "Autentica Cucina Italiana",
+      "es": "Auténtica Cocina Italiana",
+      "de": "Authentische Italienische Küche",
+      "fr": "Cuisine Italienne Authentique"
+    }
+  },
+  "translations": {
+    "en": {
+      "chooseLanguage": "Choose your language",
+      "welcome": "Welcome",
+      "menu": "Menu",
+      "back": "Back",
+      "categories": {
+        "food": "Food",
+        "drinks": "Drinks",
+        "desserts": "Desserts"
+      },
+      "subcategories": {
+        "starters": "Starters",
+        "pasta": "Pasta",
+        "risotto": "Risotto",
+        "secondDishes": "Second Dishes",
+        "largeSalads": "Large Salads",
+        "pizza": "Pizza",
+        "softDrinks": "Soft Drinks",
+        "wines": "Wines",
+        "beers": "Beers",
+        "cocktails": "Cocktails",
+        "hotDrinks": "Hot Drinks",
+        "italianClassic": "Italian Classic",
+        "mySelectSignature": "My Select Signature",
+        "martinisTheLegend": "Martini’s The Legend",
+        "pyratParadise": "Pyrat Paradise",
+        "surfinInTheUSA": "Surfin’ In The U.S.A.",
+        "allNightLong": "All Night Long",
+        "responsabileDriver": "Responsible Driver",
+        "touringSpecialties": "Touring Specialties",
+        "ginVodka": "Gin Aromas & Vodka Charm",
+        "laCantina": "The Cellar",
+        "beer": "Beer",
+        "spiritsLiqueur": "Spirits and Liqueur",
+        "juicesSoftDrinks": "Fresh Juices, Bottled Juices & Soft Drinks",
+        "coffeeHouse": "Coffee House",
+        "sweetPastry": "Small Pastry",
+        "cakesDesserts": "Cakes and Desserts"
+      },
+      "ingredients": "Ingredients",
+      "currency": "€"
+    },
+    "it": {
+      "chooseLanguage": "Scegli la tua lingua",
+      "welcome": "Benvenuto",
+      "menu": "Menù",
+      "back": "Indietro",
+      "categories": {
+        "food": "Cibo",
+        "drinks": "Bevande",
+        "desserts": "Dessert"
+      },
+      "subcategories": {
+        "starters": "Antipasti",
+        "pasta": "Pasta",
+        "risotto": "Risotto",
+        "secondDishes": "Secondi Piatti",
+        "largeSalads": "Insalatone",
+        "pizza": "Pizza",
+        "softDrinks": "Bibite",
+        "wines": "Vini",
+        "beers": "Birre",
+        "cocktails": "Cocktail",
+        "hotDrinks": "Bevande Calde",
+        "italianClassic": "Italian Classic",
+        "mySelectSignature": "My Select Signature",
+        "martinisTheLegend": "Martini’s The Legend",
+        "pyratParadise": "Pyrat Paradise",
+        "surfinInTheUSA": "Surfin’ In The U.S.A.",
+        "allNightLong": "All Night Long",
+        "responsabileDriver": "Responsabile Driver",
+        "touringSpecialties": "Touring Specialties",
+        "ginVodka": "I Profumi del Gin e il Fascino della Vodka",
+        "laCantina": "La Cantina",
+        "beer": "Birra",
+        "spiritsLiqueur": "Spirits and Liqueur",
+        "juicesSoftDrinks": "Spremute, Succhi, Acqua e Bibite",
+        "coffeeHouse": "Coffee House",
+        "sweetPastry": "Piccola Pasticceria",
+        "cakesDesserts": "Torte e Dessert"
+      },
+      "ingredients": "Ingredienti",
+      "currency": "€"
+    },
+    "es": {
+      "chooseLanguage": "Elige tu idioma",
+      "welcome": "Bienvenido",
+      "menu": "Menú",
+      "back": "Atrás",
+      "categories": {
+        "food": "Comida",
+        "drinks": "Bebidas",
+        "desserts": "Postres"
+      },
+      "subcategories": {
+        "starters": "Entrantes",
+        "pasta": "Pasta",
+        "risotto": "Risotto",
+        "secondDishes": "Segundos Platos",
+        "largeSalads": "Ensaladas",
+        "pizza": "Pizza",
+        "softDrinks": "Refrescos",
+        "wines": "Vinos",
+        "beers": "Cervezas",
+        "cocktails": "Cócteles",
+        "hotDrinks": "Bebidas Calientes",
+        "italianClassic": "Clásicos italianos",
+        "mySelectSignature": "Mis cócteles signature con Select",
+        "martinisTheLegend": "Martini: la leyenda",
+        "pyratParadise": "Paraíso Pyrat",
+        "surfinInTheUSA": "Surfin’ In The U.S.A.",
+        "allNightLong": "Toda la noche",
+        "responsabileDriver": "Conductor responsable",
+        "touringSpecialties": "Especialidades Touring",
+        "ginVodka": "Aromas del gin y encanto del vodka",
+        "laCantina": "La bodega",
+        "beer": "Cerveza",
+        "spiritsLiqueur": "Destilados y licores",
+        "juicesSoftDrinks": "Zumos, jugos embotellados y refrescos",
+        "coffeeHouse": "Cafetería",
+        "sweetPastry": "Pequeña pastelería",
+        "cakesDesserts": "Tartas y postres"
+      },
+      "ingredients": "Ingredientes",
+      "currency": "€"
+    },
+    "de": {
+      "chooseLanguage": "Wählen Sie Ihre Sprache",
+      "welcome": "Willkommen",
+      "menu": "Speisekarte",
+      "back": "Zurück",
+      "categories": {
+        "food": "Speisen",
+        "drinks": "Getränke",
+        "desserts": "Desserts"
+      },
+      "subcategories": {
+        "starters": "Vorspeisen",
+        "pasta": "Pasta",
+        "risotto": "Risotto",
+        "secondDishes": "Hauptgerichte",
+        "largeSalads": "Große Salate",
+        "pizza": "Pizza",
+        "softDrinks": "Erfrischungsgetränke",
+        "wines": "Weine",
+        "beers": "Biere",
+        "cocktails": "Cocktails",
+        "hotDrinks": "Heißgetränke",
+        "italianClassic": "Italienische Klassiker",
+        "mySelectSignature": "Meine Select Signatures",
+        "martinisTheLegend": "Martini: die Legende",
+        "pyratParadise": "Pyrat-Paradies",
+        "surfinInTheUSA": "Surfin’ In The U.S.A.",
+        "allNightLong": "Die ganze Nacht",
+        "responsabileDriver": "Verantwortlicher Fahrer",
+        "touringSpecialties": "Touring-Spezialitäten",
+        "ginVodka": "Gin-Aromen & Vodka-Charme",
+        "laCantina": "Der Weinkeller",
+        "beer": "Bier",
+        "spiritsLiqueur": "Spirituosen und Liköre",
+        "juicesSoftDrinks": "Frische Säfte, Flaschensäfte & Softdrinks",
+        "coffeeHouse": "Kaffeehaus",
+        "sweetPastry": "Kleine Patisserie",
+        "cakesDesserts": "Kuchen und Desserts"
+      },
+      "ingredients": "Zutaten",
+      "currency": "€"
+    },
+    "fr": {
+      "chooseLanguage": "Choisissez votre langue",
+      "welcome": "Bienvenue",
+      "menu": "Menu",
+      "back": "Retour",
+      "categories": {
+        "food": "Plats",
+        "drinks": "Boissons",
+        "desserts": "Desserts"
+      },
+      "subcategories": {
+        "starters": "Entrées",
+        "pasta": "Pâtes",
+        "risotto": "Risotto",
+        "secondDishes": "Plats Principaux",
+        "largeSalads": "Grandes Salades",
+        "pizza": "Pizza",
+        "softDrinks": "Boissons Fraîches",
+        "wines": "Vins",
+        "beers": "Bières",
+        "cocktails": "Cocktails",
+        "hotDrinks": "Boissons Chaudes",
+        "italianClassic": "Classiques italiens",
+        "mySelectSignature": "Mes signatures au Select",
+        "martinisTheLegend": "Martini : la légende",
+        "pyratParadise": "Paradis Pyrat",
+        "surfinInTheUSA": "Surfin’ In The U.S.A.",
+        "allNightLong": "Toute la nuit",
+        "responsabileDriver": "Conducteur responsable",
+        "touringSpecialties": "Spécialités Touring",
+        "ginVodka": "Parfums du gin & charme de la vodka",
+        "laCantina": "La cave",
+        "beer": "Bière",
+        "spiritsLiqueur": "Spiritueux et liqueurs",
+        "juicesSoftDrinks": "Jus frais, jus en bouteille et boissons fraîches",
+        "coffeeHouse": "Café",
+        "sweetPastry": "Petite pâtisserie",
+        "cakesDesserts": "Gâteaux et desserts"
+      },
+      "ingredients": "Ingrédients",
+      "currency": "€"
+    }
+  },
+  "menu": {
+    "food": {
+      "starters": [
+        {
+          "id": "s1",
+          "image": "images/bruschetta.webp",
+          "name": {
+            "en": "Bruschetta al Pomodoro",
+            "it": "Bruschetta al Pomodoro",
+            "es": "Bruschetta de Tomate",
+            "de": "Tomaten-Bruschetta",
+            "fr": "Bruschetta à la Tomate"
+          },
+          "ingredients": {
+            "en": "Toasted bread, fresh tomatoes, garlic, basil, extra virgin olive oil",
+            "it": "Pane tostato, pomodori freschi, aglio, basilico, olio extravergine d'oliva",
+            "es": "Pan tostado, tomates frescos, ajo, albahaca, aceite de oliva virgen extra",
+            "de": "Geröstetes Brot, frische Tomaten, Knoblauch, Basilikum, natives Olivenöl",
+            "fr": "Pain grillé, tomates fraîches, ail, basilic, huile d'olive extra vierge"
+          },
+          "price": 8.5
+        },
+        {
+          "id": "s2",
+          "image": "images/caprese.webp",
+          "name": {
+            "en": "Caprese Salad",
+            "it": "Insalata Caprese",
+            "es": "Ensalada Caprese",
+            "de": "Caprese-Salat",
+            "fr": "Salade Caprese"
+          },
+          "ingredients": {
+            "en": "Buffalo mozzarella, vine tomatoes, fresh basil, olive oil, sea salt",
+            "it": "Mozzarella di bufala, pomodori a grappolo, basilico fresco, olio d'oliva, sale marino",
+            "es": "Mozzarella de búfala, tomates de rama, albahaca fresca, aceite de oliva, sal marina",
+            "de": "Büffelmozzarella, Rispentomaten, frisches Basilikum, Olivenöl, Meersalz",
+            "fr": "Mozzarella di bufala, tomates grappe, basilic frais, huile d'olive, sel marin"
+          },
+          "price": 11.0
+        },
+        {
+          "id": "s3",
+          "image": "images/carpaccio.webp",
+          "name": {
+            "en": "Beef Carpaccio",
+            "it": "Carpaccio di Manzo",
+            "es": "Carpaccio de Ternera",
+            "de": "Rindercarpaccio",
+            "fr": "Carpaccio de Bœuf"
+          },
+          "ingredients": {
+            "en": "Thinly sliced raw beef, arugula, parmesan shavings, lemon, capers",
+            "it": "Manzo crudo a fette sottili, rucola, scaglie di parmigiano, limone, capperi",
+            "es": "Ternera cruda en lonchas finas, rúcula, virutas de parmesano, limón, alcaparras",
+            "de": "Dünn geschnittenes rohes Rindfleisch, Rucola, Parmesanhobel, Zitrone, Kapern",
+            "fr": "Bœuf cru tranché finement, roquette, copeaux de parmesan, citron, câpres"
+          },
+          "price": 14.5
+        },
+        {
+          "id": "s4",
+          "image": "images/antipasto.webp",
+          "name": {
+            "en": "Mixed Antipasto Board",
+            "it": "Tagliere di Antipasti Misti",
+            "es": "Tabla de Antipasto Mixto",
+            "de": "Gemischte Antipasti-Platte",
+            "fr": "Planche d'Antipasti Mixtes"
+          },
+          "ingredients": {
+            "en": "Cured meats, aged cheeses, olives, sun-dried tomatoes, focaccia",
+            "it": "Salumi, formaggi stagionati, olive, pomodori secchi, focaccia",
+            "es": "Embutidos, quesos curados, aceitunas, tomates secos, focaccia",
+            "de": "Wurstwaren, gereifte Käse, Oliven, getrocknete Tomaten, Focaccia",
+            "fr": "Charcuterie, fromages affinés, olives, tomates séchées, focaccia"
+          },
+          "price": 16.0
+        },
+        {
+          "id": "s5",
+          "image": "images/arancini.webp",
+          "name": {
+            "en": "Sicilian Arancini",
+            "it": "Arancini Siciliani",
+            "es": "Arancini Sicilianos",
+            "de": "Sizilianische Arancini",
+            "fr": "Arancini Siciliens"
+          },
+          "ingredients": {
+            "en": "Saffron risotto balls, mozzarella, ragù, breadcrumbs, fried golden",
+            "it": "Palle di risotto allo zafferano, mozzarella, ragù, pangrattato, fritte dorate",
+            "es": "Bolas de risotto al azafrán, mozzarella, ragú, pan rallado, fritas",
+            "de": "Safran-Risottobällchen, Mozzarella, Ragù, Semmelbrösel, goldgelb frittiert",
+            "fr": "Boulettes de risotto au safran, mozzarella, ragù, chapelure, frites dorées"
+          },
+          "price": 9.5
+        }
+      ],
+      "pasta": [
+        {
+          "id": "p1",
+          "image": "images/carbonara.webp",
+          "name": {
+            "en": "Spaghetti Carbonara",
+            "it": "Spaghetti alla Carbonara",
+            "es": "Espaguetis a la Carbonara",
+            "de": "Spaghetti Carbonara",
+            "fr": "Spaghetti à la Carbonara"
+          },
+          "ingredients": {
+            "en": "Spaghetti, guanciale, egg yolk, pecorino romano, black pepper",
+            "it": "Spaghetti, guanciale, tuorlo d'uovo, pecorino romano, pepe nero",
+            "es": "Espaguetis, guanciale, yema de huevo, pecorino romano, pimienta negra",
+            "de": "Spaghetti, Guanciale, Eigelb, Pecorino Romano, schwarzer Pfeffer",
+            "fr": "Spaghetti, guanciale, jaune d'œuf, pecorino romano, poivre noir"
+          },
+          "price": 13.5
+        },
+        {
+          "id": "p2",
+          "image": "images/cacio.webp",
+          "name": {
+            "en": "Cacio e Pepe",
+            "it": "Cacio e Pepe",
+            "es": "Cacio e Pepe",
+            "de": "Cacio e Pepe",
+            "fr": "Cacio e Pepe"
+          },
+          "ingredients": {
+            "en": "Tonnarelli pasta, pecorino romano, freshly ground black pepper",
+            "it": "Tonnarelli, pecorino romano, pepe nero macinato fresco",
+            "es": "Pasta tonnarelli, pecorino romano, pimienta negra recién molida",
+            "de": "Tonnarelli-Pasta, Pecorino Romano, frisch gemahlener schwarzer Pfeffer",
+            "fr": "Pâtes tonnarelli, pecorino romano, poivre noir fraîchement moulu"
+          },
+          "price": 12.0
+        },
+        {
+          "id": "p3",
+          "image": "images/amatriciana.webp",
+          "name": {
+            "en": "Bucatini Amatriciana",
+            "it": "Bucatini all'Amatriciana",
+            "es": "Bucatini a la Amatriciana",
+            "de": "Bucatini Amatriciana",
+            "fr": "Bucatini à l'Amatriciana"
+          },
+          "ingredients": {
+            "en": "Bucatini, guanciale, San Marzano tomatoes, pecorino, chili",
+            "it": "Bucatini, guanciale, pomodori San Marzano, pecorino, peperoncino",
+            "es": "Bucatini, guanciale, tomates San Marzano, pecorino, guindilla",
+            "de": "Bucatini, Guanciale, San-Marzano-Tomaten, Pecorino, Chili",
+            "fr": "Bucatini, guanciale, tomates San Marzano, pecorino, piment"
+          },
+          "price": 14.0
+        },
+        {
+          "id": "p4",
+          "image": "images/ragu.webp",
+          "name": {
+            "en": "Tagliatelle al Ragù",
+            "it": "Tagliatelle al Ragù",
+            "es": "Tallarines al Ragú",
+            "de": "Tagliatelle al Ragù",
+            "fr": "Tagliatelles au Ragù"
+          },
+          "ingredients": {
+            "en": "Fresh tagliatelle, slow-cooked beef ragù, parmesan, herbs",
+            "it": "Tagliatelle fresche, ragù di manzo cotto a fuoco lento, parmigiano, erbe",
+            "es": "Tallarines frescos, ragú de ternera cocido a fuego lento, parmesano, hierbas",
+            "de": "Frische Tagliatelle, langsam geschmortes Rinder-Ragù, Parmesan, Kräuter",
+            "fr": "Tagliatelles fraîches, ragù de bœuf mijoté, parmesan, herbes"
+          },
+          "price": 15.5
+        },
+        {
+          "id": "p5",
+          "image": "images/lasagna.webp",
+          "name": {
+            "en": "Lasagna alla Bolognese",
+            "it": "Lasagna alla Bolognese",
+            "es": "Lasaña a la Boloñesa",
+            "de": "Lasagne alla Bolognese",
+            "fr": "Lasagnes à la Bolognaise"
+          },
+          "ingredients": {
+            "en": "Layered pasta, beef ragù, béchamel, mozzarella, parmesan",
+            "it": "Pasta a strati, ragù di manzo, besciamella, mozzarella, parmigiano",
+            "es": "Pasta en capas, ragú de ternera, bechamel, mozzarella, parmesano",
+            "de": "Geschichtete Pasta, Rinder-Ragù, Béchamel, Mozzarella, Parmesan",
+            "fr": "Pâtes en couches, ragù de bœuf, béchamel, mozzarella, parmesan"
+          },
+          "price": 14.5
+        },
+        {
+          "id": "p6",
+          "image": "images/gnocchi.webp",
+          "name": {
+            "en": "Gnocchi al Pesto",
+            "it": "Gnocchi al Pesto",
+            "es": "Ñoquis al Pesto",
+            "de": "Gnocchi al Pesto",
+            "fr": "Gnocchis au Pesto"
+          },
+          "ingredients": {
+            "en": "Potato gnocchi, fresh basil pesto, pine nuts, parmesan, garlic",
+            "it": "Gnocchi di patate, pesto di basilico fresco, pinoli, parmigiano, aglio",
+            "es": "Ñoquis de patata, pesto de albahaca fresca, piñones, parmesano, ajo",
+            "de": "Kartoffelgnocchi, frisches Basilikumpesto, Pinienkerne, Parmesan, Knoblauch",
+            "fr": "Gnocchis de pomme de terre, pesto de basilic frais, pignons, parmesan, ail"
+          },
+          "price": 13.0
+        }
+      ],
+      "risotto": [
+        {
+          "id": "r1",
+          "image": "images/risotto-milanese.webp",
+          "name": {
+            "en": "Risotto alla Milanese",
+            "it": "Risotto alla Milanese",
+            "es": "Risotto a la Milanesa",
+            "de": "Risotto alla Milanese",
+            "fr": "Risotto à la Milanaise"
+          },
+          "ingredients": {
+            "en": "Carnaroli rice, saffron, bone marrow, parmesan, butter",
+            "it": "Riso Carnaroli, zafferano, midollo di bue, parmigiano, burro",
+            "es": "Arroz Carnaroli, azafrán, médula ósea, parmesano, mantequilla",
+            "de": "Carnaroli-Reis, Safran, Knochenmark, Parmesan, Butter",
+            "fr": "Riz Carnaroli, safran, moelle osseuse, parmesan, beurre"
+          },
+          "price": 16.0
+        },
+        {
+          "id": "r2",
+          "image": "images/risotto-funghi.webp",
+          "name": {
+            "en": "Mushroom Risotto",
+            "it": "Risotto ai Funghi Porcini",
+            "es": "Risotto de Setas",
+            "de": "Pilzrisotto",
+            "fr": "Risotto aux Champignons"
+          },
+          "ingredients": {
+            "en": "Carnaroli rice, porcini mushrooms, white wine, parmesan, parsley",
+            "it": "Riso Carnaroli, funghi porcini, vino bianco, parmigiano, prezzemolo",
+            "es": "Arroz Carnaroli, setas porcini, vino blanco, parmesano, perejil",
+            "de": "Carnaroli-Reis, Steinpilze, Weißwein, Parmesan, Petersilie",
+            "fr": "Riz Carnaroli, cèpes, vin blanc, parmesan, persil"
+          },
+          "price": 17.5
+        },
+        {
+          "id": "r3",
+          "image": "images/risotto-mare.webp",
+          "name": {
+            "en": "Seafood Risotto",
+            "it": "Risotto ai Frutti di Mare",
+            "es": "Risotto de Mariscos",
+            "de": "Meeresfrüchte-Risotto",
+            "fr": "Risotto aux Fruits de Mer"
+          },
+          "ingredients": {
+            "en": "Carnaroli rice, mussels, clams, prawns, calamari, white wine, parsley",
+            "it": "Riso Carnaroli, cozze, vongole, gamberi, calamari, vino bianco, prezzemolo",
+            "es": "Arroz Carnaroli, mejillones, almejas, gambas, calamares, vino blanco, perejil",
+            "de": "Carnaroli-Reis, Muscheln, Venusmuscheln, Garnelen, Tintenfisch, Weißwein, Petersilie",
+            "fr": "Riz Carnaroli, moules, palourdes, crevettes, calamars, vin blanc, persil"
+          },
+          "price": 19.0
+        },
+        {
+          "id": "r4",
+          "image": "images/risotto-zucca.webp",
+          "name": {
+            "en": "Pumpkin Risotto",
+            "it": "Risotto alla Zucca",
+            "es": "Risotto de Calabaza",
+            "de": "Kürbisrisotto",
+            "fr": "Risotto au Potiron"
+          },
+          "ingredients": {
+            "en": "Carnaroli rice, roasted pumpkin, amaretti, parmesan, sage butter",
+            "it": "Riso Carnaroli, zucca arrostita, amaretti, parmigiano, burro alla salvia",
+            "es": "Arroz Carnaroli, calabaza asada, amaretti, parmesano, mantequilla de salvia",
+            "de": "Carnaroli-Reis, gerösteter Kürbis, Amaretti, Parmesan, Salbeibutter",
+            "fr": "Riz Carnaroli, potiron rôti, amaretti, parmesan, beurre à la sauge"
+          },
+          "price": 15.5
+        }
+      ],
+      "secondDishes": [
+        {
+          "id": "sd1",
+          "image": "images/ossobuco.webp",
+          "name": {
+            "en": "Ossobuco Milanese",
+            "it": "Ossobuco alla Milanese",
+            "es": "Ossobuco a la Milanesa",
+            "de": "Ossobuco Milanese",
+            "fr": "Ossobuco à la Milanaise"
+          },
+          "ingredients": {
+            "en": "Braised veal shank, white wine, vegetables, gremolata, polenta",
+            "it": "Stinco di vitello brasato, vino bianco, verdure, gremolata, polenta",
+            "es": "Jarrete de ternera estofado, vino blanco, verduras, gremolata, polenta",
+            "de": "Geschmorte Kalbshaxe, Weißwein, Gemüse, Gremolata, Polenta",
+            "fr": "Jarret de veau braisé, vin blanc, légumes, gremolata, polenta"
+          },
+          "price": 26.0
+        },
+        {
+          "id": "sd2",
+          "image": "images/saltimbocca.webp",
+          "name": {
+            "en": "Saltimbocca alla Romana",
+            "it": "Saltimbocca alla Romana",
+            "es": "Saltimbocca a la Romana",
+            "de": "Saltimbocca alla Romana",
+            "fr": "Saltimbocca à la Romaine"
+          },
+          "ingredients": {
+            "en": "Veal escalope, prosciutto, sage, white wine, butter sauce",
+            "it": "Scaloppina di vitello, prosciutto, salvia, vino bianco, salsa al burro",
+            "es": "Escalope de ternera, prosciutto, salvia, vino blanco, salsa de mantequilla",
+            "de": "Kalbsschnitzel, Prosciutto, Salbei, Weißwein, Buttersauce",
+            "fr": "Escalope de veau, prosciutto, sauge, vin blanc, sauce au beurre"
+          },
+          "price": 22.0
+        },
+        {
+          "id": "sd3",
+          "image": "images/branzino.webp",
+          "name": {
+            "en": "Grilled Sea Bass",
+            "it": "Branzino alla Griglia",
+            "es": "Lubina a la Parrilla",
+            "de": "Gegrillter Wolfsbarsch",
+            "fr": "Bar Grillé"
+          },
+          "ingredients": {
+            "en": "Whole sea bass, lemon, herbs, olive oil, roasted vegetables",
+            "it": "Branzino intero, limone, erbe, olio d'oliva, verdure arrostite",
+            "es": "Lubina entera, limón, hierbas, aceite de oliva, verduras asadas",
+            "de": "Ganzer Wolfsbarsch, Zitrone, Kräuter, Olivenöl, geröstetes Gemüse",
+            "fr": "Bar entier, citron, herbes, huile d'olive, légumes rôtis"
+          },
+          "price": 28.0
+        },
+        {
+          "id": "sd4",
+          "image": "images/bistecca.webp",
+          "name": {
+            "en": "Florentine Steak",
+            "it": "Bistecca alla Fiorentina",
+            "es": "Chuletón Florentino",
+            "de": "Florentiner Steak",
+            "fr": "Steak Florentin"
+          },
+          "ingredients": {
+            "en": "T-bone Chianina beef, rosemary, sea salt, olive oil (per 100g)",
+            "it": "T-bone di Chianina, rosmarino, sale marino, olio d'oliva (al 100g)",
+            "es": "T-bone de Chianina, romero, sal marina, aceite de oliva (por 100g)",
+            "de": "Chianina-T-Bone, Rosmarin, Meersalz, Olivenöl (pro 100g)",
+            "fr": "T-bone de Chianina, romarin, sel marin, huile d'olive (les 100g)"
+          },
+          "price": 8.5
+        },
+        {
+          "id": "sd5",
+          "image": "images/pollo.webp",
+          "name": {
+            "en": "Chicken Milanese",
+            "it": "Cotoletta alla Milanese",
+            "es": "Pollo a la Milanesa",
+            "de": "Hähnchen Milanese",
+            "fr": "Poulet à la Milanaise"
+          },
+          "ingredients": {
+            "en": "Breaded chicken cutlet, arugula, cherry tomatoes, lemon",
+            "it": "Cotoletta di pollo impanata, rucola, pomodorini, limone",
+            "es": "Filete de pollo empanado, rúcula, tomates cherry, limón",
+            "de": "Paniertes Hähnchenschnitzel, Rucola, Kirschtomaten, Zitrone",
+            "fr": "Escalope de poulet panée, roquette, tomates cerises, citron"
+          },
+          "price": 18.5
+        }
+      ],
+      "largeSalads": [
+        {
+          "id": "ls1",
+          "image": "images/cesare.webp",
+          "name": {
+            "en": "Caesar Salad",
+            "it": "Insalata Cesare",
+            "es": "Ensalada César",
+            "de": "Caesar-Salat",
+            "fr": "Salade César"
+          },
+          "ingredients": {
+            "en": "Romaine lettuce, grilled chicken, croutons, parmesan, caesar dressing",
+            "it": "Lattuga romana, pollo grigliato, crostini, parmigiano, salsa cesare",
+            "es": "Lechuga romana, pollo a la parrilla, picatostes, parmesano, salsa césar",
+            "de": "Römersalat, gegrilltes Hähnchen, Croutons, Parmesan, Caesar-Dressing",
+            "fr": "Laitue romaine, poulet grillé, croûtons, parmesan, sauce césar"
+          },
+          "price": 13.5
+        },
+        {
+          "id": "ls2",
+          "image": "images/tonno.webp",
+          "name": {
+            "en": "Tuna Niçoise",
+            "it": "Insalata Niçoise di Tonno",
+            "es": "Ensalada Niçoise de Atún",
+            "de": "Thunfisch Niçoise",
+            "fr": "Salade Niçoise au Thon"
+          },
+          "ingredients": {
+            "en": "Seared tuna, green beans, potatoes, olives, eggs, anchovies",
+            "it": "Tonno scottato, fagiolini, patate, olive, uova, acciughe",
+            "es": "Atún sellado, judías verdes, patatas, aceitunas, huevos, anchoas",
+            "de": "Angebratener Thunfisch, grüne Bohnen, Kartoffeln, Oliven, Eier, Sardellen",
+            "fr": "Thon saisi, haricots verts, pommes de terre, olives, œufs, anchois"
+          },
+          "price": 16.0
+        },
+        {
+          "id": "ls3",
+          "image": "images/burrata-salad.webp",
+          "name": {
+            "en": "Burrata & Peach Salad",
+            "it": "Insalata di Burrata e Pesche",
+            "es": "Ensalada de Burrata y Melocotón",
+            "de": "Burrata-Pfirsich-Salat",
+            "fr": "Salade Burrata et Pêche"
+          },
+          "ingredients": {
+            "en": "Creamy burrata, grilled peaches, prosciutto, arugula, balsamic",
+            "it": "Burrata cremosa, pesche grigliate, prosciutto, rucola, balsamico",
+            "es": "Burrata cremosa, melocotones a la parrilla, prosciutto, rúcula, balsámico",
+            "de": "Cremige Burrata, gegrillte Pfirsiche, Prosciutto, Rucola, Balsamico",
+            "fr": "Burrata crémeuse, pêches grillées, prosciutto, roquette, balsamique"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "ls4",
+          "image": "images/quinoa.webp",
+          "name": {
+            "en": "Mediterranean Quinoa",
+            "it": "Quinoa Mediterranea",
+            "es": "Quinoa Mediterránea",
+            "de": "Mediterrane Quinoa",
+            "fr": "Quinoa Méditerranéen"
+          },
+          "ingredients": {
+            "en": "Quinoa, cucumber, cherry tomatoes, feta, olives, mint, lemon",
+            "it": "Quinoa, cetriolo, pomodorini, feta, olive, menta, limone",
+            "es": "Quinoa, pepino, tomates cherry, feta, aceitunas, menta, limón",
+            "de": "Quinoa, Gurke, Kirschtomaten, Feta, Oliven, Minze, Zitrone",
+            "fr": "Quinoa, concombre, tomates cerises, feta, olives, menthe, citron"
+          },
+          "price": 12.5
+        }
+      ],
+      "pizza": [
+        {
+          "id": "pz1",
+          "image": "images/margherita.webp",
+          "name": {
+            "en": "Margherita",
+            "it": "Margherita",
+            "es": "Margarita",
+            "de": "Margherita",
+            "fr": "Margherita"
+          },
+          "ingredients": {
+            "en": "San Marzano tomato, fior di latte mozzarella, fresh basil, olive oil",
+            "it": "Pomodoro San Marzano, fior di latte, basilico fresco, olio d'oliva",
+            "es": "Tomate San Marzano, fior di latte, albahaca fresca, aceite de oliva",
+            "de": "San-Marzano-Tomate, Fior di Latte, frisches Basilikum, Olivenöl",
+            "fr": "Tomate San Marzano, fior di latte, basilic frais, huile d'olive"
+          },
+          "price": 11.0
+        },
+        {
+          "id": "pz2",
+          "image": "images/diavola.webp",
+          "name": {
+            "en": "Diavola",
+            "it": "Diavola",
+            "es": "Diavola",
+            "de": "Diavola",
+            "fr": "Diavola"
+          },
+          "ingredients": {
+            "en": "Tomato, mozzarella, spicy salami, chili oil, oregano",
+            "it": "Pomodoro, mozzarella, salame piccante, olio piccante, origano",
+            "es": "Tomate, mozzarella, salami picante, aceite picante, orégano",
+            "de": "Tomate, Mozzarella, scharfe Salami, Chiliöl, Oregano",
+            "fr": "Tomate, mozzarella, salami piquant, huile pimentée, origan"
+          },
+          "price": 13.5
+        },
+        {
+          "id": "pz3",
+          "image": "images/quattro.webp",
+          "name": {
+            "en": "Quattro Formaggi",
+            "it": "Quattro Formaggi",
+            "es": "Cuatro Quesos",
+            "de": "Quattro Formaggi",
+            "fr": "Quatre Fromages"
+          },
+          "ingredients": {
+            "en": "Mozzarella, gorgonzola, fontina, parmesan, walnuts, honey",
+            "it": "Mozzarella, gorgonzola, fontina, parmigiano, noci, miele",
+            "es": "Mozzarella, gorgonzola, fontina, parmesano, nueces, miel",
+            "de": "Mozzarella, Gorgonzola, Fontina, Parmesan, Walnüsse, Honig",
+            "fr": "Mozzarella, gorgonzola, fontina, parmesan, noix, miel"
+          },
+          "price": 14.5
+        },
+        {
+          "id": "pz4",
+          "image": "images/prosciutto-pizza.webp",
+          "name": {
+            "en": "Prosciutto e Funghi",
+            "it": "Prosciutto e Funghi",
+            "es": "Jamón y Champiñones",
+            "de": "Prosciutto und Pilze",
+            "fr": "Prosciutto et Champignons"
+          },
+          "ingredients": {
+            "en": "Tomato, mozzarella, cooked ham, mushrooms, oregano",
+            "it": "Pomodoro, mozzarella, prosciutto cotto, funghi, origano",
+            "es": "Tomate, mozzarella, jamón cocido, champiñones, orégano",
+            "de": "Tomate, Mozzarella, Kochschinken, Pilze, Oregano",
+            "fr": "Tomate, mozzarella, jambon cuit, champignons, origan"
+          },
+          "price": 13.0
+        },
+        {
+          "id": "pz5",
+          "image": "images/burrata-pizza.webp",
+          "name": {
+            "en": "Burrata & Parma",
+            "it": "Burrata e Parma",
+            "es": "Burrata y Parma",
+            "de": "Burrata und Parma",
+            "fr": "Burrata et Parme"
+          },
+          "ingredients": {
+            "en": "Tomato, fresh burrata, prosciutto di Parma, arugula, cherry tomatoes",
+            "it": "Pomodoro, burrata fresca, prosciutto di Parma, rucola, pomodorini",
+            "es": "Tomate, burrata fresca, prosciutto de Parma, rúcula, tomates cherry",
+            "de": "Tomate, frische Burrata, Parmaschinken, Rucola, Kirschtomaten",
+            "fr": "Tomate, burrata fraîche, prosciutto di Parma, roquette, tomates cerises"
+          },
+          "price": 16.5
+        },
+        {
+          "id": "pz6",
+          "image": "images/vegetariana.webp",
+          "name": {
+            "en": "Vegetariana",
+            "it": "Vegetariana",
+            "es": "Vegetariana",
+            "de": "Vegetarisch",
+            "fr": "Végétarienne"
+          },
+          "ingredients": {
+            "en": "Tomato, mozzarella, grilled vegetables, olives, basil",
+            "it": "Pomodoro, mozzarella, verdure grigliate, olive, basilico",
+            "es": "Tomate, mozzarella, verduras a la parrilla, aceitunas, albahaca",
+            "de": "Tomate, Mozzarella, gegrilltes Gemüse, Oliven, Basilikum",
+            "fr": "Tomate, mozzarella, légumes grillés, olives, basilic"
+          },
+          "price": 12.5
+        }
+      ]
+    },
+    "drinks": {
+      "italianClassic": [
+        {
+          "id": "ic1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Americano",
+            "it": "Americano",
+            "es": "Americano",
+            "de": "Americano",
+            "fr": "Americano"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Carpano Classico, seltz",
+            "it": "Bitter Campari, Carpano Classico, seltz",
+            "es": "Bitter Campari, Carpano Classico, soda",
+            "de": "Bitter Campari, Carpano Classico, Sodawasser",
+            "fr": "Bitter Campari, Carpano Classico, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Negroni",
+            "it": "Negroni",
+            "es": "Negroni",
+            "de": "Negroni",
+            "fr": "Negroni"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Carpano Classico, Beefeater gin",
+            "it": "Bitter Campari, Carpano Classico, gin Beefeater",
+            "es": "Bitter Campari, Carpano Classico, ginebra Beefeater",
+            "de": "Bitter Campari, Carpano Classico, Beefeater Gin",
+            "fr": "Bitter Campari, Carpano Classico, gin Beefeater"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic3",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Sbagliato",
+            "it": "Sbagliato",
+            "es": "Sbagliato",
+            "de": "Sbagliato",
+            "fr": "Sbagliato"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Carpano Classico, Prosecco",
+            "it": "Bitter Campari, Carpano Classico, Prosecco",
+            "es": "Bitter Campari, Carpano Classico, Prosecco",
+            "de": "Bitter Campari, Carpano Classico, Prosecco",
+            "fr": "Bitter Campari, Carpano Classico, Prosecco"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Cardinale",
+            "it": "Cardinale",
+            "es": "Cardinale",
+            "de": "Cardinale",
+            "fr": "Cardinale"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, dry vermouth, gin",
+            "it": "Bitter Campari, vermouth dry, gin",
+            "es": "Bitter Campari, vermut seco, ginebra",
+            "de": "Bitter Campari, trockener Wermut, Gin",
+            "fr": "Bitter Campari, vermouth dry, gin"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic5",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Select Spritz",
+            "it": "Select Spritz",
+            "es": "Select Spritz",
+            "de": "Select Spritz",
+            "fr": "Select Spritz"
+          },
+          "ingredients": {
+            "en": "Select, Prosecco, seltz",
+            "it": "Select, Prosecco, seltz",
+            "es": "Select, Prosecco, soda",
+            "de": "Select, Prosecco, Sodawasser",
+            "fr": "Select, Prosecco, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic6",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Aperol Spritz",
+            "it": "Aperol Spritz",
+            "es": "Aperol Spritz",
+            "de": "Aperol Spritz",
+            "fr": "Aperol Spritz"
+          },
+          "ingredients": {
+            "en": "Aperol, Prosecco, seltz",
+            "it": "Aperol, Prosecco, seltz",
+            "es": "Aperol, Prosecco, soda",
+            "de": "Aperol, Prosecco, Sodawasser",
+            "fr": "Aperol, Prosecco, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic7",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Campari Spritz",
+            "it": "Campari Spritz",
+            "es": "Campari Spritz",
+            "de": "Campari Spritz",
+            "fr": "Campari Spritz"
+          },
+          "ingredients": {
+            "en": "Campari, Prosecco, seltz",
+            "it": "Campari, Prosecco, seltz",
+            "es": "Campari, Prosecco, soda",
+            "de": "Campari, Prosecco, Sodawasser",
+            "fr": "Campari, Prosecco, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic8",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Cynar Spritz",
+            "it": "Cynar Spritz",
+            "es": "Cynar Spritz",
+            "de": "Cynar Spritz",
+            "fr": "Cynar Spritz"
+          },
+          "ingredients": {
+            "en": "Cynar, Prosecco, seltz",
+            "it": "Cynar, Prosecco, seltz",
+            "es": "Cynar, Prosecco, soda",
+            "de": "Cynar, Prosecco, Sodawasser",
+            "fr": "Cynar, Prosecco, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic9",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Hugo",
+            "it": "Hugo",
+            "es": "Hugo",
+            "de": "Hugo",
+            "fr": "Hugo"
+          },
+          "ingredients": {
+            "en": "Prosecco, elderflower syrup, fresh mint",
+            "it": "Prosecco, sciroppo di sambuco, menta fresca",
+            "es": "Prosecco, sirope de flor de saúco, menta fresca",
+            "de": "Prosecco, Holunderblütensirup, frische Minze",
+            "fr": "Prosecco, sirop de fleur de sureau, menthe fraîche"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic10",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Milano Torino",
+            "it": "Milano Torino",
+            "es": "Milano Torino",
+            "de": "Milano Torino",
+            "fr": "Milano Torino"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Punt e Mes",
+            "it": "Bitter Campari, Punt e Mes",
+            "es": "Bitter Campari, Punt e Mes",
+            "de": "Bitter Campari, Punt e Mes",
+            "fr": "Bitter Campari, Punt e Mes"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic11",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Milano Milano",
+            "it": "Milano Milano",
+            "es": "Milano Milano",
+            "de": "Milano Milano",
+            "fr": "Milano Milano"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Rabarbaro Zucca",
+            "it": "Bitter Campari, Rabarbaro Zucca",
+            "es": "Bitter Campari, Rabarbaro Zucca",
+            "de": "Bitter Campari, Rabarbaro Zucca",
+            "fr": "Bitter Campari, Rabarbaro Zucca"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic12",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Italian Mojito",
+            "it": "Mojito Italiano",
+            "es": "Mojito italiano",
+            "de": "Italienischer Mojito",
+            "fr": "Mojito italien"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, Cedrata Tassoni, orange, lime, mint, white cane sugar",
+            "it": "Bitter Campari, Cedrata Tassoni, arancia, lime, menta, zucchero di canna bianco",
+            "es": "Bitter Campari, Cedrata Tassoni, naranja, lima, menta, azúcar de caña blanco",
+            "de": "Bitter Campari, Cedrata Tassoni, Orange, Limette, Minze, weißer Rohrzucker",
+            "fr": "Bitter Campari, Cedrata Tassoni, orange, citron vert, menthe, sucre de canne blanc"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic13",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Nuvolari",
+            "it": "Nuvolari",
+            "es": "Nuvolari",
+            "de": "Nuvolari",
+            "fr": "Nuvolari"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, vodka, myrtle liqueur",
+            "it": "Bitter Campari, vodka, mirto",
+            "es": "Bitter Campari, vodka, liqueur de mirto",
+            "de": "Bitter Campari, Wodka, Myrtenlikör",
+            "fr": "Bitter Campari, vodka, liqueur de myrte"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic14",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Garibaldi",
+            "it": "Garibaldi",
+            "es": "Garibaldi",
+            "de": "Garibaldi",
+            "fr": "Garibaldi"
+          },
+          "ingredients": {
+            "en": "Bitter Campari, orange juice",
+            "it": "Bitter Campari, succo d’arancia",
+            "es": "Bitter Campari, zumo de naranja",
+            "de": "Bitter Campari, Orangensaft",
+            "fr": "Bitter Campari, jus d’orange"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic15",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Italian Mule",
+            "it": "Mule Italiano",
+            "es": "Mule italiano",
+            "de": "Italienischer Mule",
+            "fr": "Mule italien"
+          },
+          "ingredients": {
+            "en": "Lime juice, Bitter Campari, bitter orange liqueur, pink grapefruit soda",
+            "it": "Succo di lime, Bitter Campari, liquore all’arancia amara, soda al pompelmo rosa",
+            "es": "Zumo de lima, Bitter Campari, licor de naranja amarga, soda de pomelo rosa",
+            "de": "Limettensaft, Bitter Campari, Bitterorangenlikör, rosa Grapefruit-Limonade",
+            "fr": "Jus de citron vert, Bitter Campari, liqueur d’orange amère, soda au pamplemousse rose"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic16",
+          "image": "images/bellini.webp",
+          "name": {
+            "en": "Bellini",
+            "it": "Bellini",
+            "es": "Bellini",
+            "de": "Bellini",
+            "fr": "Bellini"
+          },
+          "ingredients": {
+            "en": "Prosecco, white peach purée",
+            "it": "Prosecco, purea di pesca bianca",
+            "es": "Prosecco, puré de melocotón blanco",
+            "de": "Prosecco, weißes Pfirsichpüree",
+            "fr": "Prosecco, purée de pêche blanche"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic17",
+          "image": "images/bellini.webp",
+          "name": {
+            "en": "Rossini",
+            "it": "Rossini",
+            "es": "Rossini",
+            "de": "Rossini",
+            "fr": "Rossini"
+          },
+          "ingredients": {
+            "en": "Prosecco, strawberry purée",
+            "it": "Prosecco, purea di fragola",
+            "es": "Prosecco, puré de fresa",
+            "de": "Prosecco, Erdbeerpüree",
+            "fr": "Prosecco, purée de fraise"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "ic18",
+          "image": "images/bellini.webp",
+          "name": {
+            "en": "Mimosa",
+            "it": "Mimosa",
+            "es": "Mimosa",
+            "de": "Mimosa",
+            "fr": "Mimosa"
+          },
+          "ingredients": {
+            "en": "Prosecco, orange purée",
+            "it": "Prosecco, purea d’arancia",
+            "es": "Prosecco, puré de naranja",
+            "de": "Prosecco, Orangenpüree",
+            "fr": "Prosecco, purée d’orange"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        }
+      ],
+      "mySelectSignature": [
+        {
+          "id": "ms1",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "The Garden",
+            "it": "Il Giardino",
+            "es": "El Jardín",
+            "de": "Der Garten",
+            "fr": "Le Jardin"
+          },
+          "ingredients": {
+            "en": "Select, Tim, seltz, scented with fresh mint and orange. Dedicated to my grandfather.",
+            "it": "Select, Tim, seltz, il tutto al profumo di menta fresca e arancia. Dedicato a mio nonno.",
+            "es": "Select, Tim, soda, aromatizado con menta fresca y naranja. Dedicado a mi abuelo.",
+            "de": "Select, Tim, Sodawasser, mit dem Duft von frischer Minze und Orange. Meinem Großvater gewidmet.",
+            "fr": "Select, Tim, eau gazeuse, parfumé à la menthe fraîche et à l’orange. Dédié à mon grand-père."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ms2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Venice Milan",
+            "it": "Venezia Milano",
+            "es": "Venecia Milán",
+            "de": "Venedig Mailand",
+            "fr": "Venise Milan"
+          },
+          "ingredients": {
+            "en": "Select, Rabarbaro Bergia, Chinotto. Two bitters joined by an intense citrus taste.",
+            "it": "Select, Rabarbaro Bergia, Chinotto. I due bitter uniti dal gusto intenso di agrume.",
+            "es": "Select, Rabarbaro Bergia, Chinotto. Dos bitters unidos por un intenso sabor cítrico.",
+            "de": "Select, Rabarbaro Bergia, Chinotto. Zwei Bitter mit intensivem Zitrusgeschmack vereint.",
+            "fr": "Select, Rabarbaro Bergia, Chinotto. Deux bitters unis par un goût intense d’agrume."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ms3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Venice Carnival",
+            "it": "Carnevale di Venezia",
+            "es": "Carnaval de Venecia",
+            "de": "Karneval von Venedig",
+            "fr": "Carnaval de Venise"
+          },
+          "ingredients": {
+            "en": "Select, Amara, sugar syrup, forest berries. Inspired by the Sherry Cobbler, an 1800s recipe.",
+            "it": "Select, Amara, sciroppo di zucchero, frutti di bosco. Ispirato allo Sherry Cobbler, una ricetta del 1800.",
+            "es": "Select, Amara, sirope de azúcar, frutos del bosque. Inspirado en el Sherry Cobbler, una receta del siglo XIX.",
+            "de": "Select, Amara, Zuckersirup, Waldbeeren. Inspiriert vom Sherry Cobbler, einem Rezept aus dem 19. Jahrhundert.",
+            "fr": "Select, Amara, sirop de sucre, fruits rouges. Inspiré du Sherry Cobbler, une recette des années 1800."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ms4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Monella",
+            "it": "Monella",
+            "es": "Monella",
+            "de": "Monella",
+            "fr": "Monella"
+          },
+          "ingredients": {
+            "en": "Select cordial, Amara, 1800 Tequila. Bitter meets lime aromas in a cordial, then joins orange liqueur and the power of tequila. Dedicated to my daughter.",
+            "it": "Cordial di Select, Amara, Tequila 1800. Il bitter incontra i profumi del lime creando un cordial e si unisce al gusto arancia del liquore e alla potenza del tequila. Dedicato a mia figlia.",
+            "es": "Cordial de Select, Amara, Tequila 1800. El bitter se une a los aromas de lima en un cordial y se combina con el sabor a naranja del licor y la fuerza del tequila. Dedicado a mi hija.",
+            "de": "Select-Cordial, Amara, 1800 Tequila. Der Bitter trifft auf Limettenaromen als Cordial und verbindet sich mit dem Orangengeschmack des Likörs und der Kraft des Tequilas. Meiner Tochter gewidmet.",
+            "fr": "Cordial de Select, Amara, Tequila 1800. Le bitter rencontre les parfums du citron vert dans un cordial, puis s’unit au goût d’orange de la liqueur et à la puissance de la tequila. Dédié à ma fille."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ms5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "May Flower",
+            "it": "Fiore di Maggio",
+            "es": "Flor de Mayo",
+            "de": "Maiblume",
+            "fr": "Fleur de Mai"
+          },
+          "ingredients": {
+            "en": "Select, Dopo Teatro Cocchi, Rivo gin, raspberry cordial. A Negroni twist with a sweet note from raspberry purée, orange, lime and chocolate bitter. Dedicated to my wife.",
+            "it": "Select, Dopo Teatro Cocchi, Rivo Gin, cordial al lampone. Un twist sul Negroni con una nota dolce creata da purea di lamponi, arancia, lime e bitter al cioccolato. Dedicato a mia moglie.",
+            "es": "Select, Dopo Teatro Cocchi, ginebra Rivo, cordial de frambuesa. Un giro del Negroni con una nota dulce de puré de frambuesa, naranja, lima y bitter de chocolate. Dedicado a mi esposa.",
+            "de": "Select, Dopo Teatro Cocchi, Rivo Gin, Himbeer-Cordial. Ein Negroni-Twist mit einer süßen Note aus Himbeerpüree, Orange, Limette und Schokoladenbitter. Meiner Frau gewidmet.",
+            "fr": "Select, Dopo Teatro Cocchi, gin Rivo, cordial de framboise. Un twist du Negroni avec une note douce de purée de framboise, orange, citron vert et bitter au chocolat. Dédié à ma femme."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ms6",
+          "image": "images/aperol.webp",
+          "name": {
+            "en": "Red Moon",
+            "it": "Luna Rossa",
+            "es": "Luna Roja",
+            "de": "Roter Mond",
+            "fr": "Lune Rouge"
+          },
+          "ingredients": {
+            "en": "Select, Amaro Camatti, Acqua Brillante Recoaro. Sailing the Mediterranean, Venice meets Genoa through citrus bubbles from an Italian tonic water.",
+            "it": "Select, Amaro Camatti, Acqua Brillante Recoaro. Navigando per il Mediterraneo, Venezia incontra Genova unite dalle bollicine agrumate di un’acqua tonica tutta italiana.",
+            "es": "Select, Amaro Camatti, Acqua Brillante Recoaro. Navegando por el Mediterráneo, Venecia se encuentra con Génova unidas por las burbujas cítricas de una tónica italiana.",
+            "de": "Select, Amaro Camatti, Acqua Brillante Recoaro. Beim Segeln im Mittelmeer trifft Venedig auf Genua, vereint durch zitrische Bläschen eines italienischen Tonic Waters.",
+            "fr": "Select, Amaro Camatti, Acqua Brillante Recoaro. En naviguant en Méditerranée, Venise rencontre Gênes, unies par les bulles citronnées d’une eau tonique italienne."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        }
+      ],
+      "martinisTheLegend": [
+        {
+          "id": "mt1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "The Vesper",
+            "it": "The Vesper",
+            "es": "The Vesper",
+            "de": "The Vesper",
+            "fr": "The Vesper"
+          },
+          "ingredients": {
+            "en": "Gin, vodka, Lillet Blanc",
+            "it": "Gin, vodka, Lillet Blanc",
+            "es": "Ginebra, vodka, Lillet Blanc",
+            "de": "Gin, Wodka, Lillet Blanc",
+            "fr": "Gin, vodka, Lillet Blanc"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "AcquaRama",
+            "it": "AcquaRama",
+            "es": "AcquaRama",
+            "de": "AcquaRama",
+            "fr": "AcquaRama"
+          },
+          "ingredients": {
+            "en": "Gin, Ratafià di Adorno",
+            "it": "Gin, Ratafià di Adorno",
+            "es": "Ginebra, Ratafià di Adorno",
+            "de": "Gin, Ratafià di Adorno",
+            "fr": "Gin, Ratafià di Adorno"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt3",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Espresso Martini",
+            "it": "Espresso Martini",
+            "es": "Espresso Martini",
+            "de": "Espresso Martini",
+            "fr": "Espresso Martini"
+          },
+          "ingredients": {
+            "en": "Vodka, Kahlua, coffee, sugar syrup",
+            "it": "Vodka, Kahlua, caffè, sciroppo di zucchero",
+            "es": "Vodka, Kahlua, café, sirope de azúcar",
+            "de": "Wodka, Kahlua, Kaffee, Zuckersirup",
+            "fr": "Vodka, Kahlua, café, sirop de sucre"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Very Very Dry Martini",
+            "it": "Very Very Dry Martini",
+            "es": "Very Very Dry Martini",
+            "de": "Very Very Dry Martini",
+            "fr": "Very Very Dry Martini"
+          },
+          "ingredients": {
+            "en": "Gin, dry vermouth",
+            "it": "Gin, vermouth dry",
+            "es": "Ginebra, vermut seco",
+            "de": "Gin, trockener Wermut",
+            "fr": "Gin, vermouth dry"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Dirty Martini",
+            "it": "Dirty Martini",
+            "es": "Dirty Martini",
+            "de": "Dirty Martini",
+            "fr": "Dirty Martini"
+          },
+          "ingredients": {
+            "en": "Gin, dry vermouth, olive brine",
+            "it": "Gin, vermouth dry, salamoia di olive",
+            "es": "Ginebra, vermut seco, salmuera de aceitunas",
+            "de": "Gin, trockener Wermut, Olivenlake",
+            "fr": "Gin, vermouth dry, saumure d’olive"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Martinez",
+            "it": "Martinez",
+            "es": "Martinez",
+            "de": "Martinez",
+            "fr": "Martinez"
+          },
+          "ingredients": {
+            "en": "Old Tom gin, sweet vermouth, Maraschino, orange bitter",
+            "it": "Old Tom gin, vermouth dolce, Maraschino, bitter all’arancia",
+            "es": "Ginebra Old Tom, vermut dulce, Maraschino, bitter de naranja",
+            "de": "Old Tom Gin, süßer Wermut, Maraschino, Orangenbitter",
+            "fr": "Gin Old Tom, vermouth doux, Maraschino, bitter à l’orange"
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "mt7",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Pornstar Martini",
+            "it": "Pornstar Martini",
+            "es": "Pornstar Martini",
+            "de": "Pornstar Martini",
+            "fr": "Pornstar Martini"
+          },
+          "ingredients": {
+            "en": "Vodka, vanilla liqueur, passion fruit purée and a small glass of Champagne",
+            "it": "Vodka, liquore alla vaniglia, purea di passion fruit e shottino di Champagne",
+            "es": "Vodka, licor de vainilla, puré de fruta de la pasión y chupito de Champagne",
+            "de": "Wodka, Vanillelikör, Passionsfruchtpüree und ein kleiner Shot Champagner",
+            "fr": "Vodka, liqueur de vanille, purée de fruit de la passion et petit verre de Champagne"
+          },
+          "price": 20.0
+        }
+      ],
+      "pyratParadise": [
+        {
+          "id": "pp1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Mojito",
+            "it": "Mojito",
+            "es": "Mojito",
+            "de": "Mojito",
+            "fr": "Mojito"
+          },
+          "ingredients": {
+            "en": "Havana 3, lime juice, mint, white cane sugar, seltz",
+            "it": "Havana 3, succo di lime, menta, zucchero di canna bianco, seltz",
+            "es": "Havana 3, zumo de lima, menta, azúcar de caña blanco, soda",
+            "de": "Havana 3, Limettensaft, Minze, weißer Rohrzucker, Sodawasser",
+            "fr": "Havana 3, jus de citron vert, menthe, sucre de canne blanc, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Cuba Libre",
+            "it": "Cuba Libre",
+            "es": "Cuba Libre",
+            "de": "Cuba Libre",
+            "fr": "Cuba Libre"
+          },
+          "ingredients": {
+            "en": "Havana 3, Coca-Cola",
+            "it": "Havana 3, Coca-Cola",
+            "es": "Havana 3, Coca-Cola",
+            "de": "Havana 3, Coca-Cola",
+            "fr": "Havana 3, Coca-Cola"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Daiquiri",
+            "it": "Daiquiri",
+            "es": "Daiquiri",
+            "de": "Daiquiri",
+            "fr": "Daiquiri"
+          },
+          "ingredients": {
+            "en": "Havana 3, lime juice, sugar syrup",
+            "it": "Havana 3, succo di lime, sciroppo di zucchero",
+            "es": "Havana 3, zumo de lima, sirope de azúcar",
+            "de": "Havana 3, Limettensaft, Zuckersirup",
+            "fr": "Havana 3, jus de citron vert, sirop de sucre"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Floridita",
+            "it": "Floridita",
+            "es": "Floridita",
+            "de": "Floridita",
+            "fr": "Floridita"
+          },
+          "ingredients": {
+            "en": "Havana 3, white cane sugar, lime juice, strawberry purée, drops of Maraschino",
+            "it": "Havana 3, zucchero di canna bianco, succo di lime, purea di fragola, gocce di Maraschino",
+            "es": "Havana 3, azúcar de caña blanco, zumo de lima, puré de fresa, gotas de Maraschino",
+            "de": "Havana 3, weißer Rohrzucker, Limettensaft, Erdbeerpüree, Tropfen Maraschino",
+            "fr": "Havana 3, sucre de canne blanc, jus de citron vert, purée de fraise, gouttes de Maraschino"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Oaxan Negroni",
+            "it": "Oaxan Negroni",
+            "es": "Oaxan Negroni",
+            "de": "Oaxan Negroni",
+            "fr": "Oaxan Negroni"
+          },
+          "ingredients": {
+            "en": "Mezcal, Punt e Mes, Bitter Campari",
+            "it": "Mezcal, Punt e Mes, Bitter Campari",
+            "es": "Mezcal, Punt e Mes, Bitter Campari",
+            "de": "Mezcal, Punt e Mes, Bitter Campari",
+            "fr": "Mezcal, Punt e Mes, Bitter Campari"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Paloma",
+            "it": "Paloma",
+            "es": "Paloma",
+            "de": "Paloma",
+            "fr": "Paloma"
+          },
+          "ingredients": {
+            "en": "Tequila, lime juice, pink grapefruit soda",
+            "it": "Tequila, succo di lime, soda al pompelmo rosa",
+            "es": "Tequila, zumo de lima, soda de pomelo rosa",
+            "de": "Tequila, Limettensaft, rosa Grapefruit-Limonade",
+            "fr": "Tequila, jus de citron vert, soda au pamplemousse rose"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp7",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Old Cuban",
+            "it": "Old Cuban",
+            "es": "Old Cuban",
+            "de": "Old Cuban",
+            "fr": "Old Cuban"
+          },
+          "ingredients": {
+            "en": "Havana 7, fresh mint, lime juice, sugar, Angostura, Prosecco",
+            "it": "Havana 7, menta fresca, succo di lime, zucchero, Angostura, Prosecco",
+            "es": "Havana 7, menta fresca, zumo de lima, azúcar, Angostura, Prosecco",
+            "de": "Havana 7, frische Minze, Limettensaft, Zucker, Angostura, Prosecco",
+            "fr": "Havana 7, menthe fraîche, jus de citron vert, sucre, Angostura, Prosecco"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp8",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Caipirina",
+            "it": "Caipirina",
+            "es": "Caipirina",
+            "de": "Caipirina",
+            "fr": "Caipirina"
+          },
+          "ingredients": {
+            "en": "Cachaça, white cane sugar, lime",
+            "it": "Cachaça, zucchero di canna bianco, lime",
+            "es": "Cachaça, azúcar de caña blanco, lima",
+            "de": "Cachaça, weißer Rohrzucker, Limette",
+            "fr": "Cachaça, sucre de canne blanc, citron vert"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp9",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Piña Colada",
+            "it": "Piña Colada",
+            "es": "Piña Colada",
+            "de": "Piña Colada",
+            "fr": "Piña Colada"
+          },
+          "ingredients": {
+            "en": "Rum, coconut cream, fresh pineapple",
+            "it": "Rum, crema di cocco, ananas fresco",
+            "es": "Ron, crema de coco, piña fresca",
+            "de": "Rum, Kokoscreme, frische Ananas",
+            "fr": "Rhum, crème de coco, ananas frais"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp10",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Tequila Sunrise",
+            "it": "Tequila Sunrise",
+            "es": "Tequila Sunrise",
+            "de": "Tequila Sunrise",
+            "fr": "Tequila Sunrise"
+          },
+          "ingredients": {
+            "en": "Tequila, orange juice, grenadine syrup",
+            "it": "Tequila, succo d’arancia, sciroppo di granatina",
+            "es": "Tequila, zumo de naranja, sirope de granadina",
+            "de": "Tequila, Orangensaft, Grenadinesirup",
+            "fr": "Tequila, jus d’orange, sirop de grenadine"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp11",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Margarita",
+            "it": "Margarita",
+            "es": "Margarita",
+            "de": "Margarita",
+            "fr": "Margarita"
+          },
+          "ingredients": {
+            "en": "Tequila, Cointreau, lime juice",
+            "it": "Tequila, Cointreau, succo di lime",
+            "es": "Tequila, Cointreau, zumo de lima",
+            "de": "Tequila, Cointreau, Limettensaft",
+            "fr": "Tequila, Cointreau, jus de citron vert"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp12",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Grand Margarita",
+            "it": "Grand Margarita",
+            "es": "Grand Margarita",
+            "de": "Grand Margarita",
+            "fr": "Grand Margarita"
+          },
+          "ingredients": {
+            "en": "Reposado tequila, Grand Marnier, lime juice",
+            "it": "Tequila Reposado, Grand Marnier, succo di lime",
+            "es": "Tequila reposado, Grand Marnier, zumo de lima",
+            "de": "Reposado-Tequila, Grand Marnier, Limettensaft",
+            "fr": "Tequila reposado, Grand Marnier, jus de citron vert"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp13",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Dark & Stormy",
+            "it": "Dark & Stormy",
+            "es": "Dark & Stormy",
+            "de": "Dark & Stormy",
+            "fr": "Dark & Stormy"
+          },
+          "ingredients": {
+            "en": "Gosling rum, lime juice, ginger beer",
+            "it": "Rum Gosling, succo di lime, ginger beer",
+            "es": "Ron Gosling, zumo de lima, ginger beer",
+            "de": "Gosling Rum, Limettensaft, Ginger Beer",
+            "fr": "Rhum Gosling, jus de citron vert, ginger beer"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "pp14",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Don’s Special Daiquiri",
+            "it": "Don’s Special Daiquiri",
+            "es": "Don’s Special Daiquiri",
+            "de": "Don’s Special Daiquiri",
+            "fr": "Don’s Special Daiquiri"
+          },
+          "ingredients": {
+            "en": "Havana 3, Havana 7, honey, lime juice, passion fruit purée",
+            "it": "Havana 3, Havana 7, miele, succo di lime, purea di passion fruit",
+            "es": "Havana 3, Havana 7, miel, zumo de lima, puré de fruta de la pasión",
+            "de": "Havana 3, Havana 7, Honig, Limettensaft, Passionsfruchtpüree",
+            "fr": "Havana 3, Havana 7, miel, jus de citron vert, purée de fruit de la passion"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        }
+      ],
+      "surfinInTheUSA": [
+        {
+          "id": "su1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Moscow Mule",
+            "it": "Moscow Mule",
+            "es": "Moscow Mule",
+            "de": "Moscow Mule",
+            "fr": "Moscow Mule"
+          },
+          "ingredients": {
+            "en": "Vodka, lime juice, ginger beer",
+            "it": "Vodka, succo di lime, ginger beer",
+            "es": "Vodka, zumo de lima, ginger beer",
+            "de": "Wodka, Limettensaft, Ginger Beer",
+            "fr": "Vodka, jus de citron vert, ginger beer"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "su2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Long Island Iced Tea",
+            "it": "Long Island Iced Tea",
+            "es": "Long Island Iced Tea",
+            "de": "Long Island Iced Tea",
+            "fr": "Long Island Iced Tea"
+          },
+          "ingredients": {
+            "en": "Vodka, gin, rum, triple sec, lime juice, sugar syrup, Coca-Cola",
+            "it": "Vodka, gin, rum, triple sec, succo di lime, sciroppo di zucchero, Coca-Cola",
+            "es": "Vodka, ginebra, ron, triple sec, zumo de lima, sirope de azúcar, Coca-Cola",
+            "de": "Wodka, Gin, Rum, Triple Sec, Limettensaft, Zuckersirup, Coca-Cola",
+            "fr": "Vodka, gin, rhum, triple sec, jus de citron vert, sirop de sucre, Coca-Cola"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "su3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Tommy’s Margarita",
+            "it": "Tommy’s Margarita",
+            "es": "Tommy’s Margarita",
+            "de": "Tommy’s Margarita",
+            "fr": "Tommy’s Margarita"
+          },
+          "ingredients": {
+            "en": "Reposado tequila, lime juice, agave honey",
+            "it": "Tequila Reposado, succo di lime, miele d’agave",
+            "es": "Tequila reposado, zumo de lima, miel de agave",
+            "de": "Reposado-Tequila, Limettensaft, Agavenhonig",
+            "fr": "Tequila reposado, jus de citron vert, miel d’agave"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "su4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Bloody Mary",
+            "it": "Bloody Mary",
+            "es": "Bloody Mary",
+            "de": "Bloody Mary",
+            "fr": "Bloody Mary"
+          },
+          "ingredients": {
+            "en": "Vodka, tomato juice, lemon juice, Tabasco, Worcestershire sauce, salt, pepper",
+            "it": "Vodka, succo di pomodoro, succo di limone, Tabasco, Worcestershire, sale, pepe",
+            "es": "Vodka, zumo de tomate, zumo de limón, Tabasco, salsa Worcestershire, sal, pimienta",
+            "de": "Wodka, Tomatensaft, Zitronensaft, Tabasco, Worcestershire-Sauce, Salz, Pfeffer",
+            "fr": "Vodka, jus de tomate, jus de citron, Tabasco, sauce Worcestershire, sel, poivre"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "su5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Mai Tai",
+            "it": "Mai Tai",
+            "es": "Mai Tai",
+            "de": "Mai Tai",
+            "fr": "Mai Tai"
+          },
+          "ingredients": {
+            "en": "Rum, Jamaican rum, orgeat syrup, lime juice, orange curaçao",
+            "it": "Rum, rum giamaicano, sciroppo di orzata, succo di lime, Orange Curaçao",
+            "es": "Ron, ron jamaicano, sirope de orgeat, zumo de lima, curaçao de naranja",
+            "de": "Rum, jamaikanischer Rum, Orgeat-Sirup, Limettensaft, Orange Curaçao",
+            "fr": "Rhum, rhum jamaïcain, sirop d’orgeat, jus de citron vert, curaçao orange"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "su6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Pimm’s No. 1",
+            "it": "Pimm’s No. 1",
+            "es": "Pimm’s No. 1",
+            "de": "Pimm’s No. 1",
+            "fr": "Pimm’s No. 1"
+          },
+          "ingredients": {
+            "en": "Pimm’s, ginger ale",
+            "it": "Pimm’s, ginger ale",
+            "es": "Pimm’s, ginger ale",
+            "de": "Pimm’s, Ginger Ale",
+            "fr": "Pimm’s, ginger ale"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        }
+      ],
+      "allNightLong": [
+        {
+          "id": "an1",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Irish Coffee",
+            "it": "Caffè Irlandese",
+            "es": "Café irlandés",
+            "de": "Irish Coffee",
+            "fr": "Café irlandais"
+          },
+          "ingredients": {
+            "en": "Whiskey, coffee, cane sugar, milk cream",
+            "it": "Whisky, caffè, zucchero di canna, crema di latte",
+            "es": "Whisky, café, azúcar de caña, crema de leche",
+            "de": "Whisky, Kaffee, Rohrzucker, Milchcreme",
+            "fr": "Whisky, café, sucre de canne, crème de lait"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "an2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Mint Julep",
+            "it": "Mint Julep",
+            "es": "Mint Julep",
+            "de": "Mint Julep",
+            "fr": "Mint Julep"
+          },
+          "ingredients": {
+            "en": "Bourbon whiskey, cane sugar, mint, seltz",
+            "it": "Bourbon whiskey, zucchero di canna, menta, seltz",
+            "es": "Whiskey bourbon, azúcar de caña, menta, soda",
+            "de": "Bourbon Whiskey, Rohrzucker, Minze, Sodawasser",
+            "fr": "Bourbon whiskey, sucre de canne, menthe, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "an3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Old Fashioned",
+            "it": "Old Fashioned",
+            "es": "Old Fashioned",
+            "de": "Old Fashioned",
+            "fr": "Old Fashioned"
+          },
+          "ingredients": {
+            "en": "Whisky, white cane sugar, Angostura, seltz",
+            "it": "Whisky, zucchero di canna bianco, Angostura, seltz",
+            "es": "Whisky, azúcar de caña blanco, Angostura, soda",
+            "de": "Whisky, weißer Rohrzucker, Angostura, Sodawasser",
+            "fr": "Whisky, sucre de canne blanc, Angostura, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "an4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Manhattan",
+            "it": "Manhattan",
+            "es": "Manhattan",
+            "de": "Manhattan",
+            "fr": "Manhattan"
+          },
+          "ingredients": {
+            "en": "Rye whiskey, Carpano Classico, Angostura",
+            "it": "Rye whiskey, Carpano Classico, Angostura",
+            "es": "Whiskey de centeno, Carpano Classico, Angostura",
+            "de": "Rye Whiskey, Carpano Classico, Angostura",
+            "fr": "Whiskey de seigle, Carpano Classico, Angostura"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "an5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Whisky Sour",
+            "it": "Whisky Sour",
+            "es": "Whisky Sour",
+            "de": "Whisky Sour",
+            "fr": "Whisky Sour"
+          },
+          "ingredients": {
+            "en": "Bourbon, lemon juice, sugar syrup",
+            "it": "Bourbon, succo di limone, sciroppo di zucchero",
+            "es": "Bourbon, zumo de limón, sirope de azúcar",
+            "de": "Bourbon, Zitronensaft, Zuckersirup",
+            "fr": "Bourbon, jus de citron, sirop de sucre"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "an6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Boulevardier",
+            "it": "Boulevardier",
+            "es": "Boulevardier",
+            "de": "Boulevardier",
+            "fr": "Boulevardier"
+          },
+          "ingredients": {
+            "en": "Bourbon, Punt e Mes, Bitter Campari, Angostura",
+            "it": "Bourbon, Punt e Mes, Bitter Campari, Angostura",
+            "es": "Bourbon, Punt e Mes, Bitter Campari, Angostura",
+            "de": "Bourbon, Punt e Mes, Bitter Campari, Angostura",
+            "fr": "Bourbon, Punt e Mes, Bitter Campari, Angostura"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        }
+      ],
+      "responsabileDriver": [
+        {
+          "id": "rd1",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Florida",
+            "it": "Florida",
+            "es": "Florida",
+            "de": "Florida",
+            "fr": "Florida"
+          },
+          "ingredients": {
+            "en": "Grapefruit juice, lemon juice, orange juice, sugar syrup, seltz",
+            "it": "Succo di pompelmo, succo di limone, succo d’arancia, sciroppo di zucchero, seltz",
+            "es": "Zumo de pomelo, zumo de limón, zumo de naranja, sirope de azúcar, soda",
+            "de": "Grapefruitsaft, Zitronensaft, Orangensaft, Zuckersirup, Sodawasser",
+            "fr": "Jus de pamplemousse, jus de citron, jus d’orange, sirop de sucre, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd2",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Shirley Temple",
+            "it": "Shirley Temple",
+            "es": "Shirley Temple",
+            "de": "Shirley Temple",
+            "fr": "Shirley Temple"
+          },
+          "ingredients": {
+            "en": "Ginger ale, grenadine syrup",
+            "it": "Ginger ale, sciroppo di granatina",
+            "es": "Ginger ale, sirope de granadina",
+            "de": "Ginger Ale, Grenadinesirup",
+            "fr": "Ginger ale, sirop de grenadine"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd3",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Negroni Free",
+            "it": "Negroni Free",
+            "es": "Negroni Free",
+            "de": "Negroni Free",
+            "fr": "Negroni Free"
+          },
+          "ingredients": {
+            "en": "Clear apple juice, non-alcoholic bitter, cranberry juice",
+            "it": "Succo di mela limpido, bitter analcolico, succo di cranberry",
+            "es": "Zumo de manzana claro, bitter sin alcohol, zumo de arándano rojo",
+            "de": "Klarer Apfelsaft, alkoholfreier Bitter, Cranberrysaft",
+            "fr": "Jus de pomme clair, bitter sans alcool, jus de cranberry"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd4",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Virgin Mojito",
+            "it": "Virgin Mojito",
+            "es": "Virgin Mojito",
+            "de": "Virgin Mojito",
+            "fr": "Virgin Mojito"
+          },
+          "ingredients": {
+            "en": "Ginger ale, lime juice, white cane sugar, mint, seltz",
+            "it": "Ginger ale, succo di lime, zucchero di canna bianco, menta, seltz",
+            "es": "Ginger ale, zumo de lima, azúcar de caña blanco, menta, soda",
+            "de": "Ginger Ale, Limettensaft, weißer Rohrzucker, Minze, Sodawasser",
+            "fr": "Ginger ale, jus de citron vert, sucre de canne blanc, menthe, eau gazeuse"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd5",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Touring Free",
+            "it": "Touring Free",
+            "es": "Touring Free",
+            "de": "Touring Free",
+            "fr": "Touring Free"
+          },
+          "ingredients": {
+            "en": "Fresh pineapple, elderflower syrup, strawberry purée",
+            "it": "Ananas fresco, sciroppo di sambuco, purea di fragola",
+            "es": "Piña fresca, sirope de flor de saúco, puré de fresa",
+            "de": "Frische Ananas, Holunderblütensirup, Erdbeerpüree",
+            "fr": "Ananas frais, sirop de fleur de sureau, purée de fraise"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd6",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Acid Jazz",
+            "it": "Acid Jazz",
+            "es": "Acid Jazz",
+            "de": "Acid Jazz",
+            "fr": "Acid Jazz"
+          },
+          "ingredients": {
+            "en": "Orange juice, lime juice, passion fruit purée, cranberry juice",
+            "it": "Succo d’arancia, succo di lime, purea di passion fruit, succo di cranberry",
+            "es": "Zumo de naranja, zumo de lima, puré de fruta de la pasión, zumo de arándano rojo",
+            "de": "Orangensaft, Limettensaft, Passionsfruchtpüree, Cranberrysaft",
+            "fr": "Jus d’orange, jus de citron vert, purée de fruit de la passion, jus de cranberry"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd7",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Jam Session",
+            "it": "Jam Session",
+            "es": "Jam Session",
+            "de": "Jam Session",
+            "fr": "Jam Session"
+          },
+          "ingredients": {
+            "en": "Raspberry purée, white peach purée, bitter orange soda",
+            "it": "Purea di lampone, purea di pesca bianca, aranciata amara",
+            "es": "Puré de frambuesa, puré de melocotón blanco, refresco de naranja amarga",
+            "de": "Himbeerpüree, weißes Pfirsichpüree, Bitterorangenlimonade",
+            "fr": "Purée de framboise, purée de pêche blanche, soda à l’orange amère"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd8",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Virgin Colada",
+            "it": "Virgin Colada",
+            "es": "Virgin Colada",
+            "de": "Virgin Colada",
+            "fr": "Virgin Colada"
+          },
+          "ingredients": {
+            "en": "Fresh pineapple, coconut cream",
+            "it": "Ananas fresco, crema di cocco",
+            "es": "Piña fresca, crema de coco",
+            "de": "Frische Ananas, Kokoscreme",
+            "fr": "Ananas frais, crème de coco"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        },
+        {
+          "id": "rd9",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Virgin Oska",
+            "it": "Virgin Oska",
+            "es": "Virgin Oska",
+            "de": "Virgin Oska",
+            "fr": "Virgin Oska"
+          },
+          "ingredients": {
+            "en": "Lime, white cane sugar, strawberry purée, bitter lemon",
+            "it": "Lime, zucchero di canna bianco, purea di fragole, Bitter Lemon",
+            "es": "Lima, azúcar de caña blanco, puré de fresa, bitter lemon",
+            "de": "Limette, weißer Rohrzucker, Erdbeerpüree, Bitter Lemon",
+            "fr": "Citron vert, sucre de canne blanc, purée de fraise, bitter lemon"
+          },
+          "price": {
+            "en": "€10.00 · happy hour €15.00",
+            "it": "€10,00 · happy hour €15,00",
+            "es": "10,00 € · hora feliz 15,00 €",
+            "de": "10,00 € · Happy Hour 15,00 €",
+            "fr": "10,00 € · happy hour 15,00 €"
+          }
+        }
+      ],
+      "touringSpecialties": [
+        {
+          "id": "ts1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Mi Ca To",
+            "it": "Mi Ca To",
+            "es": "Mi Ca To",
+            "de": "Mi Ca To",
+            "fr": "Mi Ca To"
+          },
+          "ingredients": {
+            "en": "Artisanal bitter, Tim thyme liqueur, Vermouth Verney. From Milan toward Turin, a sweet stop in Cardano al Campo with thyme aromas.",
+            "it": "Bitter artigianale, Tim liquore al timo, Vermouth Verney. Partendo da Milano verso Torino, una dolce sosta a Cardano al Campo al profumo di timo.",
+            "es": "Bitter artesanal, licor de tomillo Tim, Vermouth Verney. De Milán hacia Turín, una dulce parada en Cardano al Campo con aroma de tomillo.",
+            "de": "Handwerklicher Bitter, Tim Thymianlikör, Vermouth Verney. Von Mailand in Richtung Turin, ein süßer Halt in Cardano al Campo mit Thymianduft.",
+            "fr": "Bitter artisanal, liqueur de thym Tim, Vermouth Verney. De Milan vers Turin, une douce halte à Cardano al Campo au parfum de thym."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ts2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Jamaica Julep",
+            "it": "Jamaica Julep",
+            "es": "Jamaica Julep",
+            "de": "Jamaica Julep",
+            "fr": "Jamaica Julep"
+          },
+          "ingredients": {
+            "en": "Mint, cane sugar, passion fruit, Jamaican rum. And you feel like you are in the Caribbean.",
+            "it": "Menta, zucchero di canna, passion fruit, rum giamaicano. E ti senti ai Caraibi.",
+            "es": "Menta, azúcar de caña, fruta de la pasión, ron jamaicano. Y te sientes en el Caribe.",
+            "de": "Minze, Rohrzucker, Passionsfrucht, jamaikanischer Rum. Und du fühlst dich wie in der Karibik.",
+            "fr": "Menthe, sucre de canne, fruit de la passion, rhum jamaïcain. Et vous vous sentez aux Caraïbes."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ts3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Marmalita",
+            "it": "Marmalita",
+            "es": "Marmalita",
+            "de": "Marmalita",
+            "fr": "Marmalita"
+          },
+          "ingredients": {
+            "en": "Reposado tequila, lime juice, Cointreau, passion fruit, bitter orange marmalade. A passion for Mexico.",
+            "it": "Tequila Reposado, succo di lime, Cointreau, passion fruit, marmellata di arance amare. La passione per il Messico.",
+            "es": "Tequila reposado, zumo de lima, Cointreau, fruta de la pasión, mermelada de naranja amarga. La pasión por México.",
+            "de": "Reposado-Tequila, Limettensaft, Cointreau, Passionsfrucht, Bitterorangenmarmelade. Die Leidenschaft für Mexiko.",
+            "fr": "Tequila reposado, jus de citron vert, Cointreau, fruit de la passion, marmelade d’oranges amères. La passion du Mexique."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ts4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Candy Julep",
+            "it": "Candy Julep",
+            "es": "Candy Julep",
+            "de": "Candy Julep",
+            "fr": "Candy Julep"
+          },
+          "ingredients": {
+            "en": "Mint, cane sugar, mango, Amara orange liqueur, raspberry, Cedrata Tassoni. The candy of Sicily.",
+            "it": "Menta, zucchero di canna, mango, Amara liquore all’arancia, lampone, Cedrata Tassoni. La caramella di Sicilia.",
+            "es": "Menta, azúcar de caña, mango, licor de naranja Amara, frambuesa, Cedrata Tassoni. El caramelo de Sicilia.",
+            "de": "Minze, Rohrzucker, Mango, Amara Orangenlikör, Himbeere, Cedrata Tassoni. Das Bonbon Siziliens.",
+            "fr": "Menthe, sucre de canne, mangue, liqueur d’orange Amara, framboise, Cedrata Tassoni. Le bonbon de Sicile."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ts5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Valdostano",
+            "it": "Valdostano",
+            "es": "Valdostano",
+            "de": "Valdostano",
+            "fr": "Valdostano"
+          },
+          "ingredients": {
+            "en": "AcqueVerdi gin, artisanal bitter, Vermouth Verney. The signed Negroni from Valle d’Aosta.",
+            "it": "Gin AcqueVerdi, bitter artigianale, Vermouth Verney. Il Negroni firmato valdostano.",
+            "es": "Ginebra AcqueVerdi, bitter artesanal, Vermouth Verney. El Negroni firmado por el Valle de Aosta.",
+            "de": "AcqueVerdi Gin, handwerklicher Bitter, Vermouth Verney. Der signierte Negroni aus dem Aostatal.",
+            "fr": "Gin AcqueVerdi, bitter artisanal, Vermouth Verney. Le Negroni signé valdôtain."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "ts6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "La Dolce Vita",
+            "it": "La Dolce Vita",
+            "es": "La Dolce Vita",
+            "de": "La Dolce Vita",
+            "fr": "La Dolce Vita"
+          },
+          "ingredients": {
+            "en": "Rivo gin from Lake Como, Tim thyme liqueur. Inspired by the Golden Age of cocktails.",
+            "it": "Rivo Gin, il gin del Lago di Como, Tim liquore al timo. Ispirato alla Golden Age of Cocktail.",
+            "es": "Ginebra Rivo del lago de Como, licor de tomillo Tim. Inspirado en la edad de oro del cóctel.",
+            "de": "Rivo Gin vom Comer See, Tim Thymianlikör. Inspiriert vom Goldenen Zeitalter der Cocktails.",
+            "fr": "Gin Rivo du lac de Côme, liqueur de thym Tim. Inspiré de l’âge d’or du cocktail."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        }
+      ],
+      "ginVodka": [
+        {
+          "id": "gv1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Portofino",
+            "it": "Portofino",
+            "es": "Portofino",
+            "de": "Portofino",
+            "fr": "Portofino"
+          },
+          "ingredients": {
+            "en": "A fascinating gin with the aromas of the Ligurian Riviera di Levante; served with Mediterranean tonic.",
+            "it": "Tutti i profumi della Riviera Ligure di Levante racchiusi in un gin affascinante; servito con tonica mediterranea.",
+            "es": "Todos los aromas de la Riviera ligur de Levante en una ginebra fascinante; servida con tónica mediterránea.",
+            "de": "Alle Düfte der ligurischen Riviera di Levante in einem faszinierenden Gin; serviert mit mediterranem Tonic.",
+            "fr": "Tous les parfums de la Riviera ligure du Levant dans un gin fascinant; servi avec tonic méditerranéen."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Gunpowder",
+            "it": "Gunpowder",
+            "es": "Gunpowder",
+            "de": "Gunpowder",
+            "fr": "Gunpowder"
+          },
+          "ingredients": {
+            "en": "Irish botanicals, spices and Chinese tea in an explosive gin; paired with Tassoni superfine tonic.",
+            "it": "Botaniche irlandesi, spezie e tè cinesi in un gin esplosivo; abbinato a tonica superfine Tassoni.",
+            "es": "Botánicos irlandeses, especias y té chino en una ginebra explosiva; combinada con tónica superfina Tassoni.",
+            "de": "Irische Botanicals, Gewürze und chinesischer Tee in einem explosiven Gin; kombiniert mit Tassoni Superfine Tonic.",
+            "fr": "Botaniques irlandaises, épices et thé chinois dans un gin explosif; accompagné d’un tonic superfine Tassoni."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Gin Mare",
+            "it": "Gin Mare",
+            "es": "Gin Mare",
+            "de": "Gin Mare",
+            "fr": "Gin Mare"
+          },
+          "ingredients": {
+            "en": "Mediterranean flavours from Barcelona, served with Mediterranean tonic.",
+            "it": "Sapori mediterranei da Barcellona, accompagnati da tonica mediterranea.",
+            "es": "Sabores mediterráneos de Barcelona, acompañados de tónica mediterránea.",
+            "de": "Mediterrane Aromen aus Barcelona, begleitet von mediterranem Tonic.",
+            "fr": "Saveurs méditerranéennes de Barcelone, accompagnées de tonic méditerranéen."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "AcqueVerdi",
+            "it": "AcqueVerdi",
+            "es": "AcqueVerdi",
+            "de": "AcqueVerdi",
+            "fr": "AcqueVerdi"
+          },
+          "ingredients": {
+            "en": "Gin from the Acqueverdi springs and St. Marcel herbs, mixed with Acqua Brillante Recoaro.",
+            "it": "Gin nato dalle sorgenti di Acqueverdi e dalle erbe di St. Marcel, miscelato con Acqua Brillante Recoaro.",
+            "es": "Ginebra nacida de los manantiales de Acqueverdi y las hierbas de St. Marcel, mezclada con Acqua Brillante Recoaro.",
+            "de": "Gin aus den Quellen von Acqueverdi und den Kräutern von St. Marcel, gemischt mit Acqua Brillante Recoaro.",
+            "fr": "Gin né des sources d’Acqueverdi et des herbes de St. Marcel, mélangé avec Acqua Brillante Recoaro."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Rivo",
+            "it": "Rivo",
+            "es": "Rivo",
+            "de": "Rivo",
+            "fr": "Rivo"
+          },
+          "ingredients": {
+            "en": "Classic distilled gin with the botanicals and aromas of Lake Como, served with Acqua Brillante Recoaro.",
+            "it": "Gin distilled classico con botaniche e profumi del Lago di Como, accompagnato da Acqua Brillante Recoaro.",
+            "es": "Ginebra distilled clásica con botánicos y aromas del lago de Como, servida con Acqua Brillante Recoaro.",
+            "de": "Klassischer Distilled Gin mit Botanicals und Aromen des Comer Sees, serviert mit Acqua Brillante Recoaro.",
+            "fr": "Gin distilled classique aux botaniques et parfums du lac de Côme, servi avec Acqua Brillante Recoaro."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Malfy",
+            "it": "Malfy",
+            "es": "Malfy",
+            "de": "Malfy",
+            "fr": "Malfy"
+          },
+          "ingredients": {
+            "en": "Amalfi Coast citrus aromas in four versions: classic, pink grapefruit, lemon, blood orange; served with Mediterranean tonic.",
+            "it": "Profumi degli agrumi della Costiera Amalfitana in quattro versioni: classico, pompelmo rosa, limone, arancia rossa; con tonica mediterranea.",
+            "es": "Aromas cítricos de la costa amalfitana en cuatro versiones: clásico, pomelo rosa, limón, naranja sanguina; con tónica mediterránea.",
+            "de": "Zitrusaromen der Amalfiküste in vier Versionen: klassisch, rosa Grapefruit, Zitrone, Blutorange; mit mediterranem Tonic.",
+            "fr": "Parfums d’agrumes de la côte amalfitaine en quatre versions : classique, pamplemousse rose, citron, orange sanguine; avec tonic méditerranéen."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv7",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Eyva",
+            "it": "Eyva",
+            "es": "Eyva",
+            "de": "Eyva",
+            "fr": "Eyva"
+          },
+          "ingredients": {
+            "en": "Mountain spelt vodka with a bold taste, served with Acqua Brillante Recoaro.",
+            "it": "Vodka al farro di montagna dal gusto deciso, servita con Acqua Brillante Recoaro.",
+            "es": "Vodka de espelta de montaña de sabor decidido, servida con Acqua Brillante Recoaro.",
+            "de": "Berg-Dinkel-Wodka mit kräftigem Geschmack, serviert mit Acqua Brillante Recoaro.",
+            "fr": "Vodka d’épeautre de montagne au goût affirmé, servie avec Acqua Brillante Recoaro."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv8",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Grey Goose",
+            "it": "Grey Goose",
+            "es": "Grey Goose",
+            "de": "Grey Goose",
+            "fr": "Grey Goose"
+          },
+          "ingredients": {
+            "en": "Famous French vodka, served with Tassoni superfine tonic.",
+            "it": "La famosa vodka francese servita con tonica superfine Tassoni.",
+            "es": "La famosa vodka francesa servida con tónica superfina Tassoni.",
+            "de": "Berühmter französischer Wodka, serviert mit Tassoni Superfine Tonic.",
+            "fr": "Célèbre vodka française servie avec tonic superfine Tassoni."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        },
+        {
+          "id": "gv9",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Beluga",
+            "it": "Beluga",
+            "es": "Beluga",
+            "de": "Beluga",
+            "fr": "Beluga"
+          },
+          "ingredients": {
+            "en": "Russian vodka served over ice with Tassoni superfine tonic.",
+            "it": "Vodka russa servita con ghiaccio e tonica superfine Tassoni.",
+            "es": "Vodka rusa servida con hielo y tónica superfina Tassoni.",
+            "de": "Russischer Wodka auf Eis mit Tassoni Superfine Tonic.",
+            "fr": "Vodka russe servie sur glace avec tonic superfine Tassoni."
+          },
+          "price": {
+            "en": "€15.00 · happy hour €18.00",
+            "it": "€15,00 · happy hour €18,00",
+            "es": "15,00 € · hora feliz 18,00 €",
+            "de": "15,00 € · Happy Hour 18,00 €",
+            "fr": "15,00 € · happy hour 18,00 €"
+          }
+        }
+      ],
+      "laCantina": [
+        {
+          "id": "lc1",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Prosecco",
+            "it": "Prosecco",
+            "es": "Prosecco",
+            "de": "Prosecco",
+            "fr": "Prosecco"
+          },
+          "ingredients": {
+            "en": "Sparkling wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino con bollicine; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino espumoso; disponible por copa, copa happy hour o botella.",
+            "de": "Schaumwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin effervescent; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €7.00 · happy glass €15.00 · bottle €25.00",
+            "it": "Bicchiere €7,00 · bicchiere happy €15,00 · bottiglia €25,00",
+            "es": "Copa 7,00 € · copa happy hour 15,00 € · botella 25,00 €",
+            "de": "Glas 7,00 € · Happy-Hour-Glas 15,00 € · Flasche 25,00 €",
+            "fr": "Verre 7,00 € · verre happy hour 15,00 € · bouteille 25,00 €"
+          }
+        },
+        {
+          "id": "lc2",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Prosecco Rosé",
+            "it": "Prosecco Rosé",
+            "es": "Prosecco Rosé",
+            "de": "Prosecco Rosé",
+            "fr": "Prosecco Rosé"
+          },
+          "ingredients": {
+            "en": "Sparkling wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino con bollicine; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino espumoso; disponible por copa, copa happy hour o botella.",
+            "de": "Schaumwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin effervescent; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €7.00 · happy glass €15.00 · bottle €25.00",
+            "it": "Bicchiere €7,00 · bicchiere happy €15,00 · bottiglia €25,00",
+            "es": "Copa 7,00 € · copa happy hour 15,00 € · botella 25,00 €",
+            "de": "Glas 7,00 € · Happy-Hour-Glas 15,00 € · Flasche 25,00 €",
+            "fr": "Verre 7,00 € · verre happy hour 15,00 € · bouteille 25,00 €"
+          }
+        },
+        {
+          "id": "lc3",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Franciacorta",
+            "it": "Franciacorta",
+            "es": "Franciacorta",
+            "de": "Franciacorta",
+            "fr": "Franciacorta"
+          },
+          "ingredients": {
+            "en": "Sparkling wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino con bollicine; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino espumoso; disponible por copa, copa happy hour o botella.",
+            "de": "Schaumwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin effervescent; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €12.00 · happy glass €18.00 · bottle €50.00",
+            "it": "Bicchiere €12,00 · bicchiere happy €18,00 · bottiglia €50,00",
+            "es": "Copa 12,00 € · copa happy hour 18,00 € · botella 50,00 €",
+            "de": "Glas 12,00 € · Happy-Hour-Glas 18,00 € · Flasche 50,00 €",
+            "fr": "Verre 12,00 € · verre happy hour 18,00 € · bouteille 50,00 €"
+          }
+        },
+        {
+          "id": "lc4",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Alta Langa",
+            "it": "Alta Langa",
+            "es": "Alta Langa",
+            "de": "Alta Langa",
+            "fr": "Alta Langa"
+          },
+          "ingredients": {
+            "en": "Sparkling wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino con bollicine; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino espumoso; disponible por copa, copa happy hour o botella.",
+            "de": "Schaumwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin effervescent; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €12.00 · happy glass €18.00 · bottle €50.00",
+            "it": "Bicchiere €12,00 · bicchiere happy €18,00 · bottiglia €50,00",
+            "es": "Copa 12,00 € · copa happy hour 18,00 € · botella 50,00 €",
+            "de": "Glas 12,00 € · Happy-Hour-Glas 18,00 € · Flasche 50,00 €",
+            "fr": "Verre 12,00 € · verre happy hour 18,00 € · bouteille 50,00 €"
+          }
+        },
+        {
+          "id": "lc5",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Trento DOC",
+            "it": "Trento DOC",
+            "es": "Trento DOC",
+            "de": "Trento DOC",
+            "fr": "Trento DOC"
+          },
+          "ingredients": {
+            "en": "Sparkling wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino con bollicine; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino espumoso; disponible por copa, copa happy hour o botella.",
+            "de": "Schaumwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin effervescent; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €15.00 · happy glass €18.00 · bottle €60.00",
+            "it": "Bicchiere €15,00 · bicchiere happy €18,00 · bottiglia €60,00",
+            "es": "Copa 15,00 € · copa happy hour 18,00 € · botella 60,00 €",
+            "de": "Glas 15,00 € · Happy-Hour-Glas 18,00 € · Flasche 60,00 €",
+            "fr": "Verre 15,00 € · verre happy hour 18,00 € · bouteille 60,00 €"
+          }
+        },
+        {
+          "id": "lc6",
+          "image": "images/pinot-grigio.webp",
+          "name": {
+            "en": "Pinot Grigio",
+            "it": "Pinot Grigio",
+            "es": "Pinot Grigio",
+            "de": "Pinot Grigio",
+            "fr": "Pinot Grigio"
+          },
+          "ingredients": {
+            "en": "White wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino bianco; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino blanco; disponible por copa, copa happy hour o botella.",
+            "de": "Weißwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin blanc; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €7.00 · happy glass €15.00 · bottle €25.00",
+            "it": "Bicchiere €7,00 · bicchiere happy €15,00 · bottiglia €25,00",
+            "es": "Copa 7,00 € · copa happy hour 15,00 € · botella 25,00 €",
+            "de": "Glas 7,00 € · Happy-Hour-Glas 15,00 € · Flasche 25,00 €",
+            "fr": "Verre 7,00 € · verre happy hour 15,00 € · bouteille 25,00 €"
+          }
+        },
+        {
+          "id": "lc7",
+          "image": "images/pinot-grigio.webp",
+          "name": {
+            "en": "Sauvignon Blanc",
+            "it": "Sauvignon Blanc",
+            "es": "Sauvignon Blanc",
+            "de": "Sauvignon Blanc",
+            "fr": "Sauvignon Blanc"
+          },
+          "ingredients": {
+            "en": "White wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino bianco; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino blanco; disponible por copa, copa happy hour o botella.",
+            "de": "Weißwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin blanc; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €7.00 · happy glass €15.00 · bottle €25.00",
+            "it": "Bicchiere €7,00 · bicchiere happy €15,00 · bottiglia €25,00",
+            "es": "Copa 7,00 € · copa happy hour 15,00 € · botella 25,00 €",
+            "de": "Glas 7,00 € · Happy-Hour-Glas 15,00 € · Flasche 25,00 €",
+            "fr": "Verre 7,00 € · verre happy hour 15,00 € · bouteille 25,00 €"
+          }
+        },
+        {
+          "id": "lc8",
+          "image": "images/pinot-grigio.webp",
+          "name": {
+            "en": "Gewürztraminer",
+            "it": "Gewürztraminer",
+            "es": "Gewürztraminer",
+            "de": "Gewürztraminer",
+            "fr": "Gewürztraminer"
+          },
+          "ingredients": {
+            "en": "White wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino bianco; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino blanco; disponible por copa, copa happy hour o botella.",
+            "de": "Weißwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin blanc; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc9",
+          "image": "images/pinot-grigio.webp",
+          "name": {
+            "en": "I Frati - Lugana",
+            "it": "I Frati - Lugana",
+            "es": "I Frati - Lugana",
+            "de": "I Frati - Lugana",
+            "fr": "I Frati - Lugana"
+          },
+          "ingredients": {
+            "en": "White wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino bianco; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino blanco; disponible por copa, copa happy hour o botella.",
+            "de": "Weißwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin blanc; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc10",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Pinot Grigio Rosé",
+            "it": "Pinot Grigio Rosé",
+            "es": "Pinot Grigio Rosé",
+            "de": "Pinot Grigio Rosé",
+            "fr": "Pinot Grigio Rosé"
+          },
+          "ingredients": {
+            "en": "Rosé wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosé; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino rosado; disponible por copa, copa happy hour o botella.",
+            "de": "Roséwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rosé; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €7.00 · happy glass €15.00 · bottle €25.00",
+            "it": "Bicchiere €7,00 · bicchiere happy €15,00 · bottiglia €25,00",
+            "es": "Copa 7,00 € · copa happy hour 15,00 € · botella 25,00 €",
+            "de": "Glas 7,00 € · Happy-Hour-Glas 15,00 € · Flasche 25,00 €",
+            "fr": "Verre 7,00 € · verre happy hour 15,00 € · bouteille 25,00 €"
+          }
+        },
+        {
+          "id": "lc11",
+          "image": "images/prosecco.webp",
+          "name": {
+            "en": "Rosa dei Frati - Valtènesi Rosé",
+            "it": "Rosa dei Frati - Valtènesi Rosé",
+            "es": "Rosa dei Frati - Valtènesi Rosé",
+            "de": "Rosa dei Frati - Valtènesi Rosé",
+            "fr": "Rosa dei Frati - Valtènesi Rosé"
+          },
+          "ingredients": {
+            "en": "Rosé wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosé; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino rosado; disponible por copa, copa happy hour o botella.",
+            "de": "Roséwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rosé; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc12",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Ronchedone - Cà dei Frati",
+            "it": "Ronchedone - Cà dei Frati",
+            "es": "Ronchedone - Cà dei Frati",
+            "de": "Ronchedone - Cà dei Frati",
+            "fr": "Ronchedone - Cà dei Frati"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc13",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Barbera Nizza Monferrato",
+            "it": "Barbera Nizza Monferrato",
+            "es": "Barbera Nizza Monferrato",
+            "de": "Barbera Nizza Monferrato",
+            "fr": "Barbera Nizza Monferrato"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc14",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Nebbiolo",
+            "it": "Nebbiolo",
+            "es": "Nebbiolo",
+            "de": "Nebbiolo",
+            "fr": "Nebbiolo"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc15",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "RossoBastardo",
+            "it": "RossoBastardo",
+            "es": "RossoBastardo",
+            "de": "RossoBastardo",
+            "fr": "RossoBastardo"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc16",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Valpolicella",
+            "it": "Valpolicella",
+            "es": "Valpolicella",
+            "de": "Valpolicella",
+            "fr": "Valpolicella"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc17",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Morellino di Scansano",
+            "it": "Morellino di Scansano",
+            "es": "Morellino di Scansano",
+            "de": "Morellino di Scansano",
+            "fr": "Morellino di Scansano"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        },
+        {
+          "id": "lc18",
+          "image": "images/chianti.webp",
+          "name": {
+            "en": "Pinot Noir",
+            "it": "Pinot Nero",
+            "es": "Pinot Noir",
+            "de": "Pinot Noir",
+            "fr": "Pinot Noir"
+          },
+          "ingredients": {
+            "en": "Red wine; available by glass, happy-hour glass or bottle.",
+            "it": "Vino rosso; disponibile al bicchiere, bicchiere happy o bottiglia.",
+            "es": "Vino tinto; disponible por copa, copa happy hour o botella.",
+            "de": "Rotwein; erhältlich im Glas, Happy-Hour-Glas oder als Flasche.",
+            "fr": "Vin rouge; disponible au verre, verre happy hour ou bouteille."
+          },
+          "price": {
+            "en": "Glass €8.00 · happy glass €15.00 · bottle €35.00",
+            "it": "Bicchiere €8,00 · bicchiere happy €15,00 · bottiglia €35,00",
+            "es": "Copa 8,00 € · copa happy hour 15,00 € · botella 35,00 €",
+            "de": "Glas 8,00 € · Happy-Hour-Glas 15,00 € · Flasche 35,00 €",
+            "fr": "Verre 8,00 € · verre happy hour 15,00 € · bouteille 35,00 €"
+          }
+        }
+      ],
+      "beer": [
+        {
+          "id": "be1",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Moretti Ricetta Originale",
+            "it": "Moretti Ricetta Originale",
+            "es": "Moretti Ricetta Originale",
+            "de": "Moretti Ricetta Originale",
+            "fr": "Moretti Ricetta Originale"
+          },
+          "ingredients": {
+            "en": "Draft beer, 0.40 L",
+            "it": "Birra alla spina, 0,40 L",
+            "es": "Cerveza de barril, 0,40 L",
+            "de": "Bier vom Fass, 0,40 L",
+            "fr": "Bière pression, 0,40 L"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "be2",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Moretti Rossa",
+            "it": "Moretti Rossa",
+            "es": "Moretti Rossa",
+            "de": "Moretti Rossa",
+            "fr": "Moretti Rossa"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be3",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Moretti Bianca",
+            "it": "Moretti Bianca",
+            "es": "Moretti Bianca",
+            "de": "Moretti Bianca",
+            "fr": "Moretti Bianca"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be4",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Moretti Zero Alcohol",
+            "it": "Moretti Zero Alcool",
+            "es": "Moretti sin alcohol",
+            "de": "Moretti Alkoholfrei",
+            "fr": "Moretti sans alcool"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be5",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Corona",
+            "it": "Corona",
+            "es": "Corona",
+            "de": "Corona",
+            "fr": "Corona"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be6",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Ichnusa",
+            "it": "Ichnusa",
+            "es": "Ichnusa",
+            "de": "Ichnusa",
+            "fr": "Ichnusa"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be7",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Messina",
+            "it": "Messina",
+            "es": "Messina",
+            "de": "Messina",
+            "fr": "Messina"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be8",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Heineken",
+            "it": "Heineken",
+            "es": "Heineken",
+            "de": "Heineken",
+            "fr": "Heineken"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be9",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Beck’s",
+            "it": "Beck’s",
+            "es": "Beck’s",
+            "de": "Beck’s",
+            "fr": "Beck’s"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be10",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Menabrea",
+            "it": "Menabrea",
+            "es": "Menabrea",
+            "de": "Menabrea",
+            "fr": "Menabrea"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be11",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Ceres",
+            "it": "Ceres",
+            "es": "Ceres",
+            "de": "Ceres",
+            "fr": "Ceres"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        },
+        {
+          "id": "be12",
+          "image": "images/moretti.webp",
+          "name": {
+            "en": "Tennent’s",
+            "it": "Tennent’s",
+            "es": "Tennent’s",
+            "de": "Tennent’s",
+            "fr": "Tennent’s"
+          },
+          "ingredients": {
+            "en": "Bottled beer",
+            "it": "Birra in bottiglia",
+            "es": "Cerveza en botella",
+            "de": "Flaschenbier",
+            "fr": "Bière en bouteille"
+          },
+          "price": 7.0
+        }
+      ],
+      "spiritsLiqueur": [
+        {
+          "id": "sl1",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Jefferson",
+            "it": "Jefferson",
+            "es": "Jefferson",
+            "de": "Jefferson",
+            "fr": "Jefferson"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl2",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Tim",
+            "it": "Tim",
+            "es": "Tim",
+            "de": "Tim",
+            "fr": "Tim"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl3",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Amara",
+            "it": "Amara",
+            "es": "Amara",
+            "de": "Amara",
+            "fr": "Amara"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl4",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Dente di Leone",
+            "it": "Dente di Leone",
+            "es": "Dente di Leone",
+            "de": "Dente di Leone",
+            "fr": "Dente di Leone"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl5",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Amaro Camatti",
+            "it": "Amaro Camatti",
+            "es": "Amaro Camatti",
+            "de": "Amaro Camatti",
+            "fr": "Amaro Camatti"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl6",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Nero di Como",
+            "it": "Nero di Como",
+            "es": "Nero di Como",
+            "de": "Nero di Como",
+            "fr": "Nero di Como"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl7",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Ratafià di Adorno",
+            "it": "Ratafià di Adorno",
+            "es": "Ratafià di Adorno",
+            "de": "Ratafià di Adorno",
+            "fr": "Ratafià di Adorno"
+          },
+          "ingredients": {
+            "en": "Bitter liqueur / amaro",
+            "it": "Liquore amaro",
+            "es": "Licor amaro",
+            "de": "Bitterlikör / Amaro",
+            "fr": "Liqueur amère / amaro"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "sl8",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Talisker Sky",
+            "it": "Talisker Sky",
+            "es": "Talisker Sky",
+            "de": "Talisker Sky",
+            "fr": "Talisker Sky"
+          },
+          "ingredients": {
+            "en": "Whisky served neat or over ice",
+            "it": "Whisky servito liscio o con ghiaccio",
+            "es": "Whisky servido solo o con hielo",
+            "de": "Whisky pur oder auf Eis serviert",
+            "fr": "Whisky servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl9",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Oban 14",
+            "it": "Oban 14",
+            "es": "Oban 14",
+            "de": "Oban 14",
+            "fr": "Oban 14"
+          },
+          "ingredients": {
+            "en": "Whisky served neat or over ice",
+            "it": "Whisky servito liscio o con ghiaccio",
+            "es": "Whisky servido solo o con hielo",
+            "de": "Whisky pur oder auf Eis serviert",
+            "fr": "Whisky servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl10",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Lagavulin 8",
+            "it": "Lagavulin 8",
+            "es": "Lagavulin 8",
+            "de": "Lagavulin 8",
+            "fr": "Lagavulin 8"
+          },
+          "ingredients": {
+            "en": "Whisky served neat or over ice",
+            "it": "Whisky servito liscio o con ghiaccio",
+            "es": "Whisky servido solo o con hielo",
+            "de": "Whisky pur oder auf Eis serviert",
+            "fr": "Whisky servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl11",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Laphroaig 10",
+            "it": "Laphroaig 10",
+            "es": "Laphroaig 10",
+            "de": "Laphroaig 10",
+            "fr": "Laphroaig 10"
+          },
+          "ingredients": {
+            "en": "Whisky served neat or over ice",
+            "it": "Whisky servito liscio o con ghiaccio",
+            "es": "Whisky servido solo o con hielo",
+            "de": "Whisky pur oder auf Eis serviert",
+            "fr": "Whisky servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl12",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Caol Ila 12",
+            "it": "Caol Ila 12",
+            "es": "Caol Ila 12",
+            "de": "Caol Ila 12",
+            "fr": "Caol Ila 12"
+          },
+          "ingredients": {
+            "en": "Whisky served neat or over ice",
+            "it": "Whisky servito liscio o con ghiaccio",
+            "es": "Whisky servido solo o con hielo",
+            "de": "Whisky pur oder auf Eis serviert",
+            "fr": "Whisky servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl13",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Zacapa 23",
+            "it": "Zacapa 23",
+            "es": "Zacapa 23",
+            "de": "Zacapa 23",
+            "fr": "Zacapa 23"
+          },
+          "ingredients": {
+            "en": "Rum served neat or over ice",
+            "it": "Rum servito liscio o con ghiaccio",
+            "es": "Ron servido solo o con hielo",
+            "de": "Rum pur oder auf Eis serviert",
+            "fr": "Rhum servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl14",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Don Papa",
+            "it": "Don Papa",
+            "es": "Don Papa",
+            "de": "Don Papa",
+            "fr": "Don Papa"
+          },
+          "ingredients": {
+            "en": "Rum served neat or over ice",
+            "it": "Rum servito liscio o con ghiaccio",
+            "es": "Ron servido solo o con hielo",
+            "de": "Rum pur oder auf Eis serviert",
+            "fr": "Rhum servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl15",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Diplomatico",
+            "it": "Diplomatico",
+            "es": "Diplomatico",
+            "de": "Diplomatico",
+            "fr": "Diplomatico"
+          },
+          "ingredients": {
+            "en": "Rum served neat or over ice",
+            "it": "Rum servito liscio o con ghiaccio",
+            "es": "Ron servido solo o con hielo",
+            "de": "Rum pur oder auf Eis serviert",
+            "fr": "Rhum servi sec ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl16",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Zacapa XO",
+            "it": "Zacapa XO",
+            "es": "Zacapa XO",
+            "de": "Zacapa XO",
+            "fr": "Zacapa XO"
+          },
+          "ingredients": {
+            "en": "Rum served neat or over ice",
+            "it": "Rum servito liscio o con ghiaccio",
+            "es": "Ron servido solo o con hielo",
+            "de": "Rum pur oder auf Eis serviert",
+            "fr": "Rhum servi sec ou sur glace"
+          },
+          "price": 30.0
+        },
+        {
+          "id": "sl17",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "1800",
+            "it": "1800",
+            "es": "1800",
+            "de": "1800",
+            "fr": "1800"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl18",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "1800 Reposado",
+            "it": "1800 Reposado",
+            "es": "1800 Reposado",
+            "de": "1800 Reposado",
+            "fr": "1800 Reposado"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl19",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "1800 Añejo",
+            "it": "1800 Añejo",
+            "es": "1800 Añejo",
+            "de": "1800 Añejo",
+            "fr": "1800 Añejo"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl20",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Don Julio",
+            "it": "Don Julio",
+            "es": "Don Julio",
+            "de": "Don Julio",
+            "fr": "Don Julio"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl21",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Don Julio Reposado",
+            "it": "Don Julio Reposado",
+            "es": "Don Julio Reposado",
+            "de": "Don Julio Reposado",
+            "fr": "Don Julio Reposado"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        },
+        {
+          "id": "sl22",
+          "image": "images/negroni.webp",
+          "name": {
+            "en": "Don Añejo",
+            "it": "Don Añejo",
+            "es": "Don Añejo",
+            "de": "Don Añejo",
+            "fr": "Don Añejo"
+          },
+          "ingredients": {
+            "en": "Tequila served neat or over ice",
+            "it": "Tequila servito liscio o con ghiaccio",
+            "es": "Tequila servida sola o con hielo",
+            "de": "Tequila pur oder auf Eis serviert",
+            "fr": "Tequila servie sèche ou sur glace"
+          },
+          "price": 15.0
+        }
+      ],
+      "juicesSoftDrinks": [
+        {
+          "id": "js1",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Fresh Orange Juice",
+            "it": "Spremuta di Arancia",
+            "es": "Zumo de naranja natural",
+            "de": "Frisch gepresster Orangensaft",
+            "fr": "Jus d’orange frais"
+          },
+          "ingredients": {
+            "en": "Freshly squeezed orange juice",
+            "it": "Succo d’arancia spremuto fresco",
+            "es": "Zumo de naranja recién exprimido",
+            "de": "Frisch gepresster Orangensaft",
+            "fr": "Jus d’orange fraîchement pressé"
+          },
+          "price": 6.0
+        },
+        {
+          "id": "js2",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Fresh Grapefruit Juice",
+            "it": "Spremuta di Pompelmo",
+            "es": "Zumo de pomelo natural",
+            "de": "Frisch gepresster Grapefruitsaft",
+            "fr": "Jus de pamplemousse frais"
+          },
+          "ingredients": {
+            "en": "Freshly squeezed grapefruit juice",
+            "it": "Succo di pompelmo spremuto fresco",
+            "es": "Zumo de pomelo recién exprimido",
+            "de": "Frisch gepresster Grapefruitsaft",
+            "fr": "Jus de pamplemousse fraîchement pressé"
+          },
+          "price": 6.0
+        },
+        {
+          "id": "js3",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "ACE Juice",
+            "it": "Succo ACE",
+            "es": "Zumo ACE",
+            "de": "ACE-Saft",
+            "fr": "Jus ACE"
+          },
+          "ingredients": {
+            "en": "Orange, carrot and lemon juice in a bottle",
+            "it": "Succo in bottiglia di arancia, carota e limone",
+            "es": "Zumo en botella de naranja, zanahoria y limón",
+            "de": "Flaschensaft aus Orange, Karotte und Zitrone",
+            "fr": "Jus en bouteille orange, carotte et citron"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js4",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Blueberry Juice",
+            "it": "Succo Mirtillo",
+            "es": "Zumo de arándano",
+            "de": "Heidelbeersaft",
+            "fr": "Jus de myrtille"
+          },
+          "ingredients": {
+            "en": "Blueberry juice in a bottle",
+            "it": "Succo di mirtillo in bottiglia",
+            "es": "Zumo de arándano en botella",
+            "de": "Heidelbeersaft in der Flasche",
+            "fr": "Jus de myrtille en bouteille"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js5",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Apple Juice",
+            "it": "Succo Mela",
+            "es": "Zumo de manzana",
+            "de": "Apfelsaft",
+            "fr": "Jus de pomme"
+          },
+          "ingredients": {
+            "en": "Apple juice in a bottle",
+            "it": "Succo di mela in bottiglia",
+            "es": "Zumo de manzana en botella",
+            "de": "Apfelsaft in der Flasche",
+            "fr": "Jus de pomme en bouteille"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js6",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Peach Juice",
+            "it": "Succo Pesca",
+            "es": "Zumo de melocotón",
+            "de": "Pfirsichsaft",
+            "fr": "Jus de pêche"
+          },
+          "ingredients": {
+            "en": "Peach juice in a bottle",
+            "it": "Succo di pesca in bottiglia",
+            "es": "Zumo de melocotón en botella",
+            "de": "Pfirsichsaft in der Flasche",
+            "fr": "Jus de pêche en bouteille"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js7",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Pear Juice",
+            "it": "Succo Pera",
+            "es": "Zumo de pera",
+            "de": "Birnensaft",
+            "fr": "Jus de poire"
+          },
+          "ingredients": {
+            "en": "Pear juice in a bottle",
+            "it": "Succo di pera in bottiglia",
+            "es": "Zumo de pera en botella",
+            "de": "Birnensaft in der Flasche",
+            "fr": "Jus de poire en bouteille"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js8",
+          "image": "images/juice.webp",
+          "name": {
+            "en": "Apricot Juice",
+            "it": "Succo Albicocca",
+            "es": "Zumo de albaricoque",
+            "de": "Aprikosensaft",
+            "fr": "Jus d’abricot"
+          },
+          "ingredients": {
+            "en": "Apricot juice in a bottle",
+            "it": "Succo di albicocca in bottiglia",
+            "es": "Zumo de albaricoque en botella",
+            "de": "Aprikosensaft in der Flasche",
+            "fr": "Jus d’abricot en bouteille"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js9",
+          "image": "images/water.webp",
+          "name": {
+            "en": "Still Water",
+            "it": "Acqua Naturale",
+            "es": "Agua sin gas",
+            "de": "Stilles Wasser",
+            "fr": "Eau plate"
+          },
+          "ingredients": {
+            "en": "Natural still water, 0.5 L or 1 L",
+            "it": "Acqua naturale, 0,5 L o 1 L",
+            "es": "Agua sin gas, 0,5 L o 1 L",
+            "de": "Stilles Wasser, 0,5 L oder 1 L",
+            "fr": "Eau plate, 0,5 L ou 1 L"
+          },
+          "price": {
+            "en": "0.5 L €2.50 · 1 L €5.00",
+            "it": "0,5 L €2,50 · 1 L €5,00",
+            "es": "0,5 L 2,50 € · 1 L 5,00 €",
+            "de": "0,5 L 2,50 € · 1 L 5,00 €",
+            "fr": "0,5 L 2,50 € · 1 L 5,00 €"
+          }
+        },
+        {
+          "id": "js10",
+          "image": "images/water.webp",
+          "name": {
+            "en": "Sparkling Water",
+            "it": "Acqua Frizzante",
+            "es": "Agua con gas",
+            "de": "Sprudelwasser",
+            "fr": "Eau pétillante"
+          },
+          "ingredients": {
+            "en": "Sparkling water, 0.5 L or 1 L",
+            "it": "Acqua frizzante, 0,5 L o 1 L",
+            "es": "Agua con gas, 0,5 L o 1 L",
+            "de": "Sprudelwasser, 0,5 L oder 1 L",
+            "fr": "Eau pétillante, 0,5 L ou 1 L"
+          },
+          "price": {
+            "en": "0.5 L €2.50 · 1 L €5.00",
+            "it": "0,5 L €2,50 · 1 L €5,00",
+            "es": "0,5 L 2,50 € · 1 L 5,00 €",
+            "de": "0,5 L 2,50 € · 1 L 5,00 €",
+            "fr": "0,5 L 2,50 € · 1 L 5,00 €"
+          }
+        },
+        {
+          "id": "js11",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Coca-Cola",
+            "it": "Coca-Cola",
+            "es": "Coca-Cola",
+            "de": "Coca-Cola",
+            "fr": "Coca-Cola"
+          },
+          "ingredients": {
+            "en": "Soft drink",
+            "it": "Bibita",
+            "es": "Refresco",
+            "de": "Erfrischungsgetränk",
+            "fr": "Boisson fraîche"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js12",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Coca-Cola Zero",
+            "it": "Coca-Cola Zero",
+            "es": "Coca-Cola Zero",
+            "de": "Coca-Cola Zero",
+            "fr": "Coca-Cola Zero"
+          },
+          "ingredients": {
+            "en": "Sugar-free soft drink",
+            "it": "Bibita senza zucchero",
+            "es": "Refresco sin azúcar",
+            "de": "Zuckerfreies Erfrischungsgetränk",
+            "fr": "Boisson fraîche sans sucre"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js13",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Fanta",
+            "it": "Fanta",
+            "es": "Fanta",
+            "de": "Fanta",
+            "fr": "Fanta"
+          },
+          "ingredients": {
+            "en": "Orange soft drink",
+            "it": "Bibita all’arancia",
+            "es": "Refresco de naranja",
+            "de": "Orangenlimonade",
+            "fr": "Boisson à l’orange"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js14",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Sprite",
+            "it": "Sprite",
+            "es": "Sprite",
+            "de": "Sprite",
+            "fr": "Sprite"
+          },
+          "ingredients": {
+            "en": "Lemon-lime soft drink",
+            "it": "Bibita al limone e lime",
+            "es": "Refresco de limón y lima",
+            "de": "Zitronen-Limetten-Limonade",
+            "fr": "Boisson citron-citron vert"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js15",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Bitter Orange Soda",
+            "it": "Aranciata Amara",
+            "es": "Naranjada amarga",
+            "de": "Bitterorangenlimonade",
+            "fr": "Soda à l’orange amère"
+          },
+          "ingredients": {
+            "en": "Bitter orange soft drink",
+            "it": "Bibita all’arancia amara",
+            "es": "Refresco de naranja amarga",
+            "de": "Bitterorangen-Erfrischungsgetränk",
+            "fr": "Boisson à l’orange amère"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js16",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Chinotto",
+            "it": "Chinotto",
+            "es": "Chinotto",
+            "de": "Chinotto",
+            "fr": "Chinotto"
+          },
+          "ingredients": {
+            "en": "Chinotto citrus soft drink",
+            "it": "Bibita al chinotto",
+            "es": "Refresco cítrico de chinotto",
+            "de": "Chinotto-Zitruslimonade",
+            "fr": "Boisson pétillante au chinotto"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js17",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Citron Soda",
+            "it": "Cedrata",
+            "es": "Refresco de cidra",
+            "de": "Zitronatzitronen-Limonade",
+            "fr": "Soda au cédrat"
+          },
+          "ingredients": {
+            "en": "Citron soft drink",
+            "it": "Bibita alla cedrata",
+            "es": "Refresco de cidra",
+            "de": "Zedratzitronen-Limonade",
+            "fr": "Boisson au cédrat"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js18",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Ginger Ale",
+            "it": "Ginger Ale",
+            "es": "Ginger Ale",
+            "de": "Ginger Ale",
+            "fr": "Ginger Ale"
+          },
+          "ingredients": {
+            "en": "Ginger ale soft drink",
+            "it": "Bibita ginger ale",
+            "es": "Refresco ginger ale",
+            "de": "Ginger-Ale-Erfrischungsgetränk",
+            "fr": "Boisson ginger ale"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js19",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Ginger Beer",
+            "it": "Ginger Beer",
+            "es": "Ginger Beer",
+            "de": "Ginger Beer",
+            "fr": "Ginger Beer"
+          },
+          "ingredients": {
+            "en": "Ginger beer soft drink",
+            "it": "Bibita ginger beer",
+            "es": "Refresco ginger beer",
+            "de": "Ginger-Beer-Erfrischungsgetränk",
+            "fr": "Boisson ginger beer"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js20",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Lemonsoda",
+            "it": "Lemonsoda",
+            "es": "Lemonsoda",
+            "de": "Lemonsoda",
+            "fr": "Lemonsoda"
+          },
+          "ingredients": {
+            "en": "Lemon soft drink",
+            "it": "Bibita al limone",
+            "es": "Refresco de limón",
+            "de": "Zitronenlimonade",
+            "fr": "Boisson au citron"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js21",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Tonic Water",
+            "it": "Tonica",
+            "es": "Tónica",
+            "de": "Tonic Water",
+            "fr": "Tonic"
+          },
+          "ingredients": {
+            "en": "Tonic water",
+            "it": "Acqua tonica",
+            "es": "Agua tónica",
+            "de": "Tonic Water",
+            "fr": "Eau tonique"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "js22",
+          "image": "images/coke.webp",
+          "name": {
+            "en": "Red Bull",
+            "it": "Red Bull",
+            "es": "Red Bull",
+            "de": "Red Bull",
+            "fr": "Red Bull"
+          },
+          "ingredients": {
+            "en": "Energy drink",
+            "it": "Energy drink",
+            "es": "Bebida energética",
+            "de": "Energy-Drink",
+            "fr": "Boisson énergisante"
+          },
+          "price": 5.0
+        }
+      ],
+      "coffeeHouse": [
+        {
+          "id": "ch1",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Espresso Coffee",
+            "it": "Caffè Espresso",
+            "es": "Café espresso",
+            "de": "Espresso",
+            "fr": "Café espresso"
+          },
+          "ingredients": {
+            "en": "Espresso coffee",
+            "it": "Caffè espresso",
+            "es": "Café espresso",
+            "de": "Espresso-Kaffee",
+            "fr": "Café espresso"
+          },
+          "price": 2.0
+        },
+        {
+          "id": "ch2",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Decaffeinated Coffee",
+            "it": "Caffè Decaffeinato",
+            "es": "Café descafeinado",
+            "de": "Entkoffeinierter Kaffee",
+            "fr": "Café décaféiné"
+          },
+          "ingredients": {
+            "en": "Decaffeinated coffee",
+            "it": "Caffè decaffeinato",
+            "es": "Café descafeinado",
+            "de": "Entkoffeinierter Kaffee",
+            "fr": "Café décaféiné"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "ch3",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Cappuccino",
+            "it": "Cappuccino",
+            "es": "Cappuccino",
+            "de": "Cappuccino",
+            "fr": "Cappuccino"
+          },
+          "ingredients": {
+            "en": "Espresso coffee and steamed milk foam",
+            "it": "Caffè espresso e crema di latte montata",
+            "es": "Café espresso y espuma de leche vaporizada",
+            "de": "Espresso und aufgeschäumte Milch",
+            "fr": "Café espresso et mousse de lait"
+          },
+          "price": 4.0
+        },
+        {
+          "id": "ch4",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Latte Macchiato",
+            "it": "Latte Macchiato",
+            "es": "Latte Macchiato",
+            "de": "Latte Macchiato",
+            "fr": "Latte Macchiato"
+          },
+          "ingredients": {
+            "en": "Steamed milk marked with espresso",
+            "it": "Latte caldo macchiato con espresso",
+            "es": "Leche vaporizada manchada con espresso",
+            "de": "Aufgeschäumte Milch mit Espresso",
+            "fr": "Lait chaud marqué d’un espresso"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "ch5",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "American Coffee",
+            "it": "Caffè Americano",
+            "es": "Café americano",
+            "de": "Americano-Kaffee",
+            "fr": "Café américain"
+          },
+          "ingredients": {
+            "en": "Espresso lengthened with hot water",
+            "it": "Espresso allungato con acqua calda",
+            "es": "Espresso alargado con agua caliente",
+            "de": "Espresso mit heißem Wasser verlängert",
+            "fr": "Espresso allongé à l’eau chaude"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "ch6",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Marocchino Coffee",
+            "it": "Caffè Marocchino",
+            "es": "Café marocchino",
+            "de": "Marocchino-Kaffee",
+            "fr": "Café marocchino"
+          },
+          "ingredients": {
+            "en": "Espresso, milk foam and cocoa",
+            "it": "Espresso, crema di latte e cacao",
+            "es": "Espresso, espuma de leche y cacao",
+            "de": "Espresso, Milchschaum und Kakao",
+            "fr": "Espresso, mousse de lait et cacao"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "ch7",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Shaken Coffee",
+            "it": "Caffè Shakerato",
+            "es": "Café agitado",
+            "de": "Geschüttelter Kaffee",
+            "fr": "Café frappé au shaker"
+          },
+          "ingredients": {
+            "en": "Chilled shaken coffee",
+            "it": "Caffè freddo shakerato",
+            "es": "Café frío agitado",
+            "de": "Kalt geschüttelter Kaffee",
+            "fr": "Café froid frappé au shaker"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "ch8",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Iced Latte",
+            "it": "Iced Latte",
+            "es": "Iced Latte",
+            "de": "Iced Latte",
+            "fr": "Iced Latte"
+          },
+          "ingredients": {
+            "en": "Cold coffee with milk and ice",
+            "it": "Caffè freddo con latte e ghiaccio",
+            "es": "Café frío con leche y hielo",
+            "de": "Kalter Kaffee mit Milch und Eis",
+            "fr": "Café froid avec lait et glace"
+          },
+          "price": 6.0
+        },
+        {
+          "id": "ch9",
+          "image": "images/espresso.webp",
+          "name": {
+            "en": "Iced Americano",
+            "it": "Iced Americano",
+            "es": "Iced Americano",
+            "de": "Iced Americano",
+            "fr": "Iced Americano"
+          },
+          "ingredients": {
+            "en": "Cold Americano coffee with ice",
+            "it": "Caffè americano freddo con ghiaccio",
+            "es": "Café americano frío con hielo",
+            "de": "Kalter Americano mit Eis",
+            "fr": "Café américain froid avec glace"
+          },
+          "price": 6.0
+        },
+        {
+          "id": "ch10",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Hot Chocolate",
+            "it": "Cioccolata",
+            "es": "Chocolate caliente",
+            "de": "Heiße Schokolade",
+            "fr": "Chocolat chaud"
+          },
+          "ingredients": {
+            "en": "Hot chocolate",
+            "it": "Cioccolata calda",
+            "es": "Chocolate caliente",
+            "de": "Heiße Schokolade",
+            "fr": "Chocolat chaud"
+          },
+          "price": 5.0
+        },
+        {
+          "id": "ch11",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Hot Chocolate with Whipped Cream",
+            "it": "Cioccolata con Panna",
+            "es": "Chocolate caliente con nata",
+            "de": "Heiße Schokolade mit Sahne",
+            "fr": "Chocolat chaud avec chantilly"
+          },
+          "ingredients": {
+            "en": "Hot chocolate with whipped cream",
+            "it": "Cioccolata calda con panna montata",
+            "es": "Chocolate caliente con nata montada",
+            "de": "Heiße Schokolade mit Schlagsahne",
+            "fr": "Chocolat chaud avec chantilly"
+          },
+          "price": 6.0
+        },
+        {
+          "id": "ch12",
+          "image": "images/cappuccino.webp",
+          "name": {
+            "en": "Tea and Herbal Infusions",
+            "it": "Tè e Tisane",
+            "es": "Té e infusiones",
+            "de": "Tee und Kräuteraufgüsse",
+            "fr": "Thés et tisanes"
+          },
+          "ingredients": {
+            "en": "Tea and herbal infusions",
+            "it": "Tè e tisane",
+            "es": "Té e infusiones",
+            "de": "Tee und Kräuteraufgüsse",
+            "fr": "Thés et tisanes"
+          },
+          "price": {
+            "en": "Price not listed",
+            "it": "Prezzo non indicato",
+            "es": "Precio no indicado",
+            "de": "Preis nicht angegeben",
+            "fr": "Prix non indiqué"
+          }
+        }
+      ]
+    },
+    "desserts": {
+      "sweetPastry": [
+        {
+          "id": "sp1",
+          "image": "images/cannoli.webp",
+          "name": {
+            "en": "Croissant",
+            "it": "Croissant",
+            "es": "Croissant",
+            "de": "Croissant",
+            "fr": "Croissant"
+          },
+          "ingredients": {
+            "en": "Plain, cream, Nutella, apricot jam, pistachio, raisin and cream, or maple pecan",
+            "it": "Liscio, crema, Nutella, marmellata di albicocca, pistacchio, uvetta e crema, o maple pecan",
+            "es": "Solo, crema, Nutella, mermelada de albaricoque, pistacho, pasas y crema, o nuez pecana con arce",
+            "de": "Natur, Creme, Nutella, Aprikosenmarmelade, Pistazie, Rosinen und Creme oder Ahorn-Pekannuss",
+            "fr": "Nature, crème, Nutella, confiture d’abricot, pistache, raisins et crème, ou noix de pécan à l’érable"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "sp2",
+          "image": "images/cannoli.webp",
+          "name": {
+            "en": "Mini Muffin",
+            "it": "Mini Muffin",
+            "es": "Mini Muffin",
+            "de": "Mini Muffin",
+            "fr": "Mini Muffin"
+          },
+          "ingredients": {
+            "en": "Small muffin pastry",
+            "it": "Piccolo muffin",
+            "es": "Mini muffin",
+            "de": "Kleiner Muffin",
+            "fr": "Mini muffin"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "sp3",
+          "image": "images/cannoli.webp",
+          "name": {
+            "en": "Shortbread Biscuits",
+            "it": "Frolle",
+            "es": "Galletas de mantequilla",
+            "de": "Mürbeteigkekse",
+            "fr": "Biscuits sablés"
+          },
+          "ingredients": {
+            "en": "Shortbread biscuits",
+            "it": "Biscotti di pasta frolla",
+            "es": "Galletas de mantequilla",
+            "de": "Mürbeteigkekse",
+            "fr": "Biscuits sablés"
+          },
+          "price": 3.0
+        },
+        {
+          "id": "sp4",
+          "image": "images/cannoli.webp",
+          "name": {
+            "en": "Plumcake",
+            "it": "Plumcake",
+            "es": "Plumcake",
+            "de": "Plumcake",
+            "fr": "Plumcake"
+          },
+          "ingredients": {
+            "en": "Soft plumcake slice",
+            "it": "Fetta di plumcake soffice",
+            "es": "Porción de plumcake suave",
+            "de": "Weiches Plumcake-Stück",
+            "fr": "Tranche de plumcake moelleux"
+          },
+          "price": 3.0
+        }
+      ],
+      "cakesDesserts": [
+        {
+          "id": "cd1",
+          "image": "images/cheesecake.webp",
+          "name": {
+            "en": "Chocolate Temptation",
+            "it": "Torta Cioccolato",
+            "es": "Tarta de chocolate",
+            "de": "Schokoladenkuchen",
+            "fr": "Gâteau au chocolat"
+          },
+          "ingredients": {
+            "en": "Chocolate cake",
+            "it": "Torta al cioccolato",
+            "es": "Tarta de chocolate",
+            "de": "Schokoladenkuchen",
+            "fr": "Gâteau au chocolat"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "cd2",
+          "image": "images/cheesecake.webp",
+          "name": {
+            "en": "Apple Cake",
+            "it": "Torta di Mele",
+            "es": "Tarta de manzana",
+            "de": "Apfelkuchen",
+            "fr": "Gâteau aux pommes"
+          },
+          "ingredients": {
+            "en": "Apple cake",
+            "it": "Torta di mele",
+            "es": "Tarta de manzana",
+            "de": "Apfelkuchen",
+            "fr": "Gâteau aux pommes"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "cd3",
+          "image": "images/cheesecake.webp",
+          "name": {
+            "en": "Jam Tart Pastry",
+            "it": "Crostata alla Marmellata",
+            "es": "Tarta de mermelada",
+            "de": "Marmeladen-Tarte",
+            "fr": "Tarte à la confiture"
+          },
+          "ingredients": {
+            "en": "Jam tart pastry",
+            "it": "Crostata alla marmellata",
+            "es": "Tarta de mermelada",
+            "de": "Marmeladen-Tarte",
+            "fr": "Tarte à la confiture"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "cd4",
+          "image": "images/tiramisu.webp",
+          "name": {
+            "en": "Tiramisu",
+            "it": "Tiramisù",
+            "es": "Tiramisú",
+            "de": "Tiramisu",
+            "fr": "Tiramisu"
+          },
+          "ingredients": {
+            "en": "Classic tiramisu dessert",
+            "it": "Classico dolce tiramisù",
+            "es": "Postre clásico tiramisú",
+            "de": "Klassisches Tiramisu-Dessert",
+            "fr": "Dessert classique tiramisu"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "cd5",
+          "image": "images/tiramisu.webp",
+          "name": {
+            "en": "Catalan Cream",
+            "it": "Crema Catalana",
+            "es": "Crema catalana",
+            "de": "Crema Catalana",
+            "fr": "Crème catalane"
+          },
+          "ingredients": {
+            "en": "Catalan custard dessert",
+            "it": "Dolce alla crema catalana",
+            "es": "Postre de crema catalana",
+            "de": "Katalanisches Cremedessert",
+            "fr": "Dessert à la crème catalane"
+          },
+          "price": 8.0
+        },
+        {
+          "id": "cd6",
+          "image": "images/tiramisu.webp",
+          "name": {
+            "en": "Chocolate Salami",
+            "it": "Salame di Cioccolato",
+            "es": "Salami de chocolate",
+            "de": "Schokoladensalami",
+            "fr": "Saucisson au chocolat"
+          },
+          "ingredients": {
+            "en": "Chocolate salami dessert",
+            "it": "Dolce salame di cioccolato",
+            "es": "Postre de salami de chocolate",
+            "de": "Schokoladensalami-Dessert",
+            "fr": "Dessert saucisson au chocolat"
+          },
+          "price": 8.0
+        }
+      ]
+    }
+  }
+}
